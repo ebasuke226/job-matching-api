@@ -41,6 +41,6 @@ class MLflowTracker:
         """
         評価結果記録
         """
-        with mlflow.start_run():
+        with mlflow.start_run(run_name="evaluation_run"):
             self.log_params({"evaluation_type": "offline"})
             self.log_metrics(results)
