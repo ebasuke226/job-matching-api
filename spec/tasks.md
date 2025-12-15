@@ -29,13 +29,13 @@
 
 ## フェーズ3: 統合・評価実行
 
-- [ ] Langfuse連携強化（LLM call記録）
-- [ ] Phoenix評価スクリプト作成（retrieval_hit_rate）
-- [ ] MLflow記録実装（実験run作成）
-- [ ] ABテスト準備（bucket割り当て）
-- [ ] オンライン評価指標実装（like_rate等）
-- [ ] 評価実行UI実装
-- [ ] 初回評価実行（Phoenix + MLflow）
+- [x] Langfuse連携強化（LLM call記録）
+- [x] Phoenix評価スクリプト作成（retrieval_hit_rate）
+- [x] MLflow記録実装（実験run作成）
+- [x] ABテスト準備（bucket割り当て）
+- [x] オンライン評価指標実装（like_rate等）
+- [x] 評価実行UI実装
+- [x] 初回評価実行（Phoenix + MLflow）
 
 ## フェーズ4: 改善・拡張
 
