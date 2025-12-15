@@ -19,7 +19,10 @@ class Anonymizer:
         """
         # PII置換
         for key, pattern in self.pii_patterns.items():
-            text = re.sub(pattern, f"[{key}_anonymized]", text)
+            matches = re.findall(pattern, text)
+            for match in matches:
+                hashed = self.hash_pii(match)
+                text = text.replace(match, f"[{key}_{hashed[:8]}]")  # ハッシュ置換
 
         # 要約（長文の場合）
         if len(text) > 500:
