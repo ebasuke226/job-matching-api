@@ -1,0 +1,18 @@
+langchain==0.3.*
+langchain-openai==0.2.*
+langgraph==0.2.*
+langsmith==0.1.*
+openai==1.*
+qdrant-client==1.16.*
+sentence-transformers==3.*
+rank-bm25==0.2.*
+faiss-cpu==1.8.*
+ragas==0.1.*             # 生成評価の定番メトリクス
+datasets==2.*
+ir-datasets==0.5.*
+beir==2.*                 # 必要に応じて（HF経由で取得するなら省略可）
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+numpy pandas scikit-learn
+pyyaml
+tqdm

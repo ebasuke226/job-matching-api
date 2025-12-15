@@ -1,0 +1,579 @@
+chunk_size,collection,question_id,question_ja,retrieval_query,top_k_chunks,answer_ja,context_preview,doc_ids_top,embed_ms,search_ms,retrieval_ms,generation_ms,e2e_ms
+128,beir_nfcorpus_cs128,1,LDLコレステロールとは何で、なぜ重要なの？,What is LDL cholesterol and why does it matter?,8,"### 分かること
+LDLコレステロール（低密度リポタンパク質コレステロール）は、心血管疾患（CHD）リスクの重要な指標であり、特にその濃度が高いと動脈硬化や冠動脈疾患のリスクが増加することが示されています。最適なLDLコレステロールの範囲は50〜70 mg/dlとされ、これを下回ることが望ましいとされています（doc:MED-1428）。LDLコレステロールの低下は、動脈硬化の進行や冠動脈疾患のイベントを最小限に抑えることに寄与することが示されています（doc:MED-1428）。
+
+### 分からないこと
+LDLコレステロールの具体的な機能や、他のコレステロール（例えばHDLコレステロール）との相互作用についての詳細は、コンテキストには記載されていません。また、LDLコレステロールの具体的な健康への影響や、個々の健康状態に応じた最適なLDLコレステロールの目標値についても、明確な情報は提供されていません。","doc=MED-1882 score=0.698 | gemfibrozil were significant, independent predictors of new CHD events. For total LDL and HDL particles, odds ratios predicting CHD benefit were 1.28 (95% CI, 1.12 to 1.47) and 0.71 (95% CI, 0.61 to 0.81), respectively. …
+doc=MED-1885 score=0.671 | LDL cholesterol in certain individuals, who are more sensitive to dietary cholesterol (about one-quarter of the population), HDL cholesterol also rises resulting in the maintenance of the LDL/HDL cholesterol ratio, a key…
+doc=MED-1428 score=0.652 | Optimal low-density lipoprotein is 50 to 70 mg/dl: lower is better and physiologically normal. The normal low-density lipoprotein (LDL) cholesterol range is 50 to 70 mg/dl for native hunter-gatherers, healthy human neona…","['MED-1882', 'MED-1885', 'MED-1428', 'MED-1882', 'MED-1882', 'MED-1882', 'MED-4352', 'MED-5118']",64.60237499959476,45.82733400093275,110.42970900052751,7046.517501999915,7157.08212699974
+128,beir_nfcorpus_cs128,2,ビタミンB12を多く含む一般的な食品は？,What are common dietary sources of vitamin B12?,8,"ビタミンB12を多く含む一般的な食品について分かることと分からないことを以下に示します。
+
+### 分かること
+1. ビタミンB12の主な食事源は動物性食品であり、具体的には肉、牛乳、卵、魚、貝類が含まれます（doc:MED-5131 chunk:0）。
+2. 魚肉、羊肉、鶏肉からのビタミンB12の生物利用能はそれぞれ平均42%、56%-89%、61%-66%であることが示されています（doc:MED-5131 chunk:0）。
+3. 卵に含まれるビタミンB12は他の動物性食品に比べて吸収率が低い（< 9%）とされています（doc:MED-5131 chunk:0）。
+
+### 分からないこと
+1. ビタミンB12を含む植物性食品の具体的な種類や量については、詳細な情報が提供されていません。
+2. ビタミンB12を強化した食品やサプリメントの具体的な例については言及されていません。
+
+このように、ビタミンB12を多く含む食品は主に動物性食品であることが分かりますが、植物性食品に関する情報は限られています。","doc=MED-981 score=0.706 | usual dietary source of vitamin B12 is animal products and those who choose to omit or restrict these products are destined to become vitamin B12 deficient. At present, the available supplement, which is usually used for…
+doc=MED-5131 score=0.687 | Vitamin B12 sources and bioavailability. The usual dietary sources of vitamin B(12) are animal foods, meat, milk, egg, fish, and shellfish. As the intrinsic factor-mediated intestinal absorption system is estimated to be…
+doc=MED-981 score=0.651 | of plasma tHcy and serum vitamin B12 of omnivores, lactovegetarians or lacto-ovovegetarians and vegans. Of the identified seventeen studies (3230 participants), only two studies reported that vegan concentrations of plas…","['MED-981', 'MED-5131', 'MED-981', 'MED-4511', 'MED-5131', 'MED-4511', 'MED-5131', 'MED-4683']",53.34454200055916,9.146000000328058,62.49054200088722,6907.809045000249,6970.424335999269
+128,beir_nfcorpus_cs128,3,食物繊維は血糖値にどう影響する？,How does fiber affect blood sugar levels?,8,"### 分かること
+食物繊維は血糖値に対してポジティブな影響を与えることが示されています。具体的には、高繊維食が血糖値のコントロールを改善することがいくつかの研究で確認されています。例えば、低GI（グリセミックインデックス）や高繊維の食事において、脈拍（パルス）を含む食品が長期的な血糖コントロールの指標を改善することが報告されています（doc:MED-2145）。また、高炭水化物・高繊維の食事がインスリン感受性を向上させ、空腹時の血糖値を低下させることも示されています（doc:MED-1609）。
+
+### 分からないこと
+食物繊維が血糖値に与える影響の具体的なメカニズムや、どの種類の食物繊維が特に効果的であるかについては、コンテキストには明確な情報が含まれていません。また、食物繊維の摂取量や食事の全体的なバランスが血糖値に与える影響についても詳細は不明です。","doc=MED-1534 score=0.614 | foods and drinks containing added fiber-depleted sugars stress and sometimes overwhelm homeostatic mechanisms but also suggest that the insulin response to food is influenced by the physical state of the food.
+doc=MED-2145 score=0.575 | (FBG) (-0.82, 95% CI -1.36 to -0.27) and insulin (-0.49, 95% CI -0.93 to -0.04). Pulses in low-GI diets (19 trials) lowered glycosylated blood proteins (GP), measured as HbA(1c) or fructosamine (-0.28, 95% CI -0.42 to -0…
+doc=MED-3733 score=0.564 | trial, type 2 diabetics (n= 13) received WB (57 g, 160 cal, 1 g fiber), RC (55 g, 21 cal, 1 g fiber), SDC (40 g, 138 cal, 2.1 g fiber), and SDC containing less sugar (SDC-LS, 40 g, 113 cal, 1.8 g fiber + 10 g polydextros…","['MED-1534', 'MED-2145', 'MED-3733', 'MED-1609', 'MED-5230', 'MED-2209', 'MED-1232', 'MED-2145']",57.974332999947364,14.594917000067653,72.56925000001502,4518.242501999339,4591.151335000177
+128,beir_nfcorpus_cs128,4,飽和脂肪酸と不飽和脂肪酸の違いは？,What is the difference between saturated and unsaturated fat?,8,"### 分かること
+飽和脂肪酸と不飽和脂肪酸の違いについて、以下の点が分かります。
+
+1. **飽和脂肪酸**は、主に動物性脂肪に多く含まれ、体内でのインスリン感受性に悪影響を及ぼす可能性があることが示されています（doc:MED-1454）。
+2. **不飽和脂肪酸**（特に一価不飽和脂肪酸）は、心血管機能を改善する可能性があるとされています（doc:MED-5267）。
+3. 飽和脂肪酸の摂取が心血管疾患（CVD）や冠動脈疾患（CHD）のリスクに関連しているかどうかについては、明確な結論が出ていないことが示されています（doc:MED-1556）。
+
+### 分からないこと
+1. 飽和脂肪酸と不飽和脂肪酸の具体的な化学構造の違いや、どの食品にどれだけ含まれているかについての詳細は、コンテキストには記載されていません。
+2. 飽和脂肪酸と不飽和脂肪酸の健康への影響の具体的なメカニズムや、推奨される摂取量についての情報も不足しています。","doc=MED-5267 score=0.590 | in fat (especially saturated fat) and diets rich in monounsaturated fats improve endothelial function.
+doc=MED-1556 score=0.573 | meta-analysis of prospective epidemiologic studies showed that there is no significant evidence for concluding that dietary saturated fat is associated with an increased risk of CHD or CVD. More data are needed to elucid…
+doc=MED-1063 score=0.572 | findings with the use of this biomarker suggest indirectly that the dietary fat profile, particularly that of saturated fat, may contribute to the etiology of diabetes.","['MED-5267', 'MED-1556', 'MED-1063', 'MED-4450', 'MED-1238', 'MED-1454', 'MED-4823', 'MED-4556']",51.88125000131549,5.229417000009562,57.110667001325055,6156.415003000802,6213.628044999496
+128,beir_nfcorpus_cs128,5,インターミッテント・ファスティング（断続的断食）とは？,What is intermittent fasting?,8,"### 分かること
+インターミッテント・ファスティング（断続的断食）は、特定の期間に食事を制限する食事法の一つであり、健康に関連するさまざまな効果があるとされています。具体的には、食事の摂取を制限することで、代謝や心血管の健康に良い影響を与える可能性があることが示唆されています（doc:MED-1617 chunk:0）。また、特定の断食法（例：ダニエルファスト）に基づく研究では、食事の変更が代謝や心血管疾患のリスク因子を改善することが報告されています（doc:MED-1617 chunk:1）。
+
+### 分からないこと
+インターミッテント・ファスティングの具体的な方法や、どのような食事が推奨されるか、またその効果の詳細については、コンテキストには記載されていません。さらに、他の断食法との比較や、長期的な健康への影響についても情報が不足しています。","doc=MED-1617 score=0.531 | fast, subjects reported to the lab for their post-intervention assessment (day 22). For both visits, subjects reported in a 12 hr fasted state, performing no strenuous physical activity during the preceding 24-48 hrs. At…
+doc=MED-1617 score=0.502 | women; 35 ± 1 yrs; range: 20-62 yrs) completed a 21 day period of modified food intake in accordance with detailed guidelines provided by investigators. All subjects purchased and prepared their own food. Following initi…
+doc=MED-4847 score=0.476 | in relevant reports. The results of the controlled studies which reported follow-up data for at least three months after fasting were quantitatively pooled. Thirty-one reports of fasting studies in patients with RA were …","['MED-1617', 'MED-1617', 'MED-4847', 'MED-1617', 'MED-1617', 'MED-1617', 'MED-1617', 'MED-1869']",49.29591700056335,9.954791999916779,59.25070900048013,6474.101294999855,6533.443961998273
+128,beir_nfcorpus_cs128,6,心臓の健康には緑茶とコーヒーどちらが良い？,Is green tea better than coffee for heart health?,8,"### 分かること
+緑茶は心臓の健康に対して急性の有益な効果があることが示されています。具体的には、緑茶の摂取が健康な個人において、上腕動脈の流れ媒介性拡張（FMD）を改善することが確認されています（doc:MED-1645 chunk:3）。これは心血管リスクに関連する内皮機能の改善を示唆しています。また、緑茶は高血圧の予防や脳卒中のリスクを低下させる可能性があるとも言われています（doc:MED-5052 chunk:1）。
+
+### 分からないこと
+コーヒーの心臓の健康に対する具体的な影響については、コンテキストには情報が含まれていません。そのため、緑茶とコーヒーのどちらが心臓の健康により良いかを比較することはできません。コーヒーの効果に関する情報がないため、結論を出すことはできません。","doc=MED-1645 score=0.741 | P<0.02), whereas it did not change significantly with caffeine (increase by 1.72%, peak at 30 min, P=NS). Neither tea nor caffeine had any effect on high-sensitivity C-reactive protein, Il-6, Il-1b, total plasma antioxid…
+doc=MED-1645 score=0.714 | The acute effect of green tea consumption on endothelial function in healthy individuals. BACKGROUND: Tea consumption is associated with decreased cardiovascular risk. Flow-mediated dilatation (FMD) of the brachial arter…
+doc=MED-1645 score=0.694 | intervention and 30, 90, and 120 min afterward. High-sensitivity C-reactive protein, interleukins 6 (Il-6) and 1b (Il-1b), total plasma antioxidative capacity, and total plasma oxidative status/stress were measured at ba…","['MED-1645', 'MED-1645', 'MED-1645', 'MED-1645', 'MED-4365', 'MED-5052', 'MED-5052', 'MED-5052']",43.86720799993782,8.57449999966775,52.44170799960557,4722.13825200015,4774.720502000491
+128,beir_nfcorpus_cs128,7,減量には低糖質と低脂質のどちらが効果的？,Which is more effective for weight loss: low-carb or low-fat diets?,8,"### 分かること
+1. 低糖質ダイエットと低脂質ダイエットの両方で、体重減少は似たような結果（約4.0 kgの減少）が得られたことが示されていますが、低糖質ダイエットはLDLコレステロールや総コレステロールの低下において優れた効果を示しています（doc:MED-4515 chunk:3）。
+2. 低糖質ダイエットは心血管疾患のリスク因子を改善する上で、従来の低脂質ダイエットよりも有利であることが示されています（doc:MED-4515 chunk:4）。
+3. 低糖質ダイエットは体重減少において有意な効果があり、特に肥満患者において体重、BMI、腹囲の減少が見られたことが報告されています（doc:MED-2586 chunk:0）。
+
+### 分からないこと
+1. どちらのダイエットがより効果的かは、個々の体質やライフスタイルによって異なる可能性があるため、一般的な結論を出すことはできません。
+2. 具体的なダイエットの実施方法や持続可能性についての詳細は、コンテキストには含まれていません。","doc=MED-4515 score=0.656 | Weight loss was similar for both diets (approximately 4.0 kg). However, reductions in LDL-C concentration and total cholesterol-HDL-C and apolipoprotein B-apolipoprotein AI ratios were greater for the low-carbohydrate co…
+doc=MED-4880 score=0.644 | the low-carb diet compared with AIN-93G (experiment 2). CONCLUSION: Restricted feeding and a low-carb diet are beneficial for alleviating cardiovascular disease risk factors, and their effects are additive, restricted fe…
+doc=MED-4515 score=0.625 | The effect of a plant-based low-carbohydrate (""Eco-Atkins"") diet on body weight and blood lipid concentrations in hyperlipidemic subjects. BACKGROUND: Low-carbohydrate, high-animal protein diets, which are advocated for …","['MED-4515', 'MED-4880', 'MED-4515', 'MED-4515', 'MED-2586', 'MED-1616', 'MED-4880', 'MED-4515']",26.14625000023807,7.335083000725717,33.48133300096379,4217.066085000624,4250.627960000202
+128,beir_nfcorpus_cs128,8,筋肉づくりにおいて植物性たんぱく質と動物性たんぱく質はどう違う？,How does plant protein compare with animal protein for muscle building?,8,"筋肉づくりにおける植物性たんぱく質と動物性たんぱく質の違いについて、以下のように分けて説明します。
+
+### 分かること
+1. **たんぱく質の摂取量**: 動物性たんぱく質の摂取量は、植物性たんぱく質の摂取量よりも多いことが示されています。例えば、ある研究では、動物性たんぱく質が1日あたり47g、植物性たんぱく質が25gであることが報告されています（doc:MED-4258 chunk:1）。
+2. **BMIとの関連**: 男性において、動物性たんぱく質の摂取はBMI（体格指数）やウエスト周囲径と正の相関があり、植物性たんぱく質の摂取は逆の相関があることが示されています（doc:MED-4258 chunk:2、doc:MED-4258 chunk:3）。これは、植物性たんぱく質が体重管理において保護的な効果を持つ可能性があることを示唆しています。
+3. **コレステロールへの影響**: 植物性たんぱく質を含む食事は、血漿コレステロールレベルを低下させる可能性があることがいくつかの研究で示されています（doc:MED-1249 chunk:1、doc:MED-1249 chunk:2）。
+
+### 分からないこと
+1. **筋肉の合成効率**: 植物性たんぱく質と動物性たんぱく質の筋肉合成における具体的な効率の違いについては、コンテキストには明記されていません。
+2. **個々のたんぱく質源の影響**: 植物性たんぱく質の中でも、特定の食品（例：豆類、穀物など）が筋肉づくりにどのように寄与するかについての詳細は不明です。
+3. **長期的な影響**: 植物性たんぱく質と動物性たんぱく質の長期的な摂取が筋肉量や体重に与える影響についての具体的なデータは提供されていません。","doc=MED-4258 score=0.602 | products contributed most to plant protein intake (54 %). Males had higher animal and plant protein intakes than females (P < 0·001). Legume and soya protein intakes were low in the whole population (0·101 and 0·174 g/d,…
+doc=MED-4258 score=0.566 | Both in males and females, plant protein intake was inversely associated with BMI (males: β = - 0·036; P < 0·001; females: β = - 0·046; P = 0·001) and WC (male: β = - 0·137; P < 0·001; female: β = - 0·096; P = 0·024). In…
+doc=MED-1249 score=0.561 | soy protein meat analogues and soy milk. The diets were similar with respect to carbohydrate, fat and sterol composition. The first study, lasting 73 days and involving six subjects, gave an indication that plasma choles…","['MED-4258', 'MED-4258', 'MED-1249', 'MED-1807', 'MED-1250', 'MED-1249', 'MED-4258', 'MED-5113']",49.39462499896763,5.368250000174157,54.762874999141786,9803.317462999985,9858.267671999783
+128,beir_nfcorpus_cs128,9,オリーブオイルはバターより健康に良い？その理由は？,Is olive oil healthier than butter? Why?,8,"### 分かること
+オリーブオイル、特にエクストラバージンオリーブオイルは、心血管疾患や死亡リスクの低下に関連していることが示されています。具体的には、エクストラバージンオリーブオイルの消費量が10g/日増加するごとに、心血管疾患のリスクが10%、死亡リスクが7%減少するという研究結果があります（doc:MED-1390 chunk:4）。また、オリーブオイルの摂取は、心血管疾患のリスクを35%から39%低下させることが報告されています（doc:MED-1390 chunk:3）。
+
+### 分からないこと
+バターとオリーブオイルを直接比較した場合の健康への影響については、具体的なデータが提供されていないため、どちらがより健康に良いかを断定することはできません。また、バターの成分や健康への影響についての詳細な情報もコンテキストには含まれていません。したがって、オリーブオイルがバターよりも健康に良いかどうかは明確には分かりません。","doc=MED-5263 score=0.627 | to the protective role of its phenolic components, including those of extra virgin olive oil.
+doc=MED-1390 score=0.606 | intake, cardiovascular disease and mortality. Results During follow-up, 277 cardiovascular events and 323 deaths occurred. Participants in the highest energy-adjusted tertile of baseline total olive oil and extra-virgin …
+doc=MED-1390 score=0.604 | Olive oil intake and risk of cardiovascular disease and mortality in the PREDIMED Study Background It is unknown whether individuals at high cardiovascular risk sustain a benefit in cardiovascular disease from increased …","['MED-5263', 'MED-1390', 'MED-1390', 'MED-1373', 'MED-1390', 'MED-5273', 'MED-1390', 'MED-1373']",55.10204100028204,14.445249998971121,69.54729099925316,5988.697544000388,6058.348419999675
+128,beir_nfcorpus_cs128,10,全粒穀物と精製穀物の違いは？,What’s the difference between whole grains and refined grains?,8,"### 分かること
+全粒穀物（Whole Grains）と精製穀物（Refined Grains）の主な違いは、全粒穀物が穀物のすべての部分（外皮、胚芽、胚乳）を含んでいるのに対し、精製穀物は主に胚乳部分のみを使用し、外皮や胚芽が取り除かれている点です。このため、全粒穀物は栄養素や食物繊維が豊富で、健康に良い影響を与えることが多いとされています（doc:MED-1308、doc:MED-1320）。全粒穀物の摂取は、2型糖尿病や心血管疾患のリスクを低下させることが示されています（doc:MED-1322、doc:MED-1305）。
+
+### 分からないこと
+具体的な栄養成分の違いや、全粒穀物と精製穀物の消費が体重管理に与える影響の詳細については、さらなる研究が必要であるため、明確には分かりません（doc:MED-1305、doc:MED-1327）。また、全粒穀物がどのようにして食欲やエネルギー利用に影響を与えるかについても、まだ解明されていない部分があります（doc:MED-1308）。","doc=MED-1322 score=0.557 | further investigations. Our results support public health recommendations to replace refined grains with whole grains and suggest that at least two servings of whole grains per day should be consumed to reduce type 2 dia…
+doc=MED-1305 score=0.544 | as lower energy density of whole grain based products, lower glycemic index, fermentation of non digestible carbohydrates (satiety signals) and finally by modulating intestinal microflora. In contrast with epidemiologica…
+doc=MED-1327 score=0.542 | disease prevention. Potential mechanisms responsible for whole grains' effects on metabolic intermediates require further investigation in large intervention trials.","['MED-1322', 'MED-1305', 'MED-1327', 'MED-1320', 'MED-1308', 'MED-2022', 'MED-1302', 'MED-2022']",47.04804199900536,11.179958000866463,58.22799999987183,6115.410751999661,6173.687460999645
+128,beir_nfcorpus_cs128,11,炎症は慢性疾患とどう関係する？,How does inflammation relate to chronic disease?,8,"### 分かること
+炎症は慢性疾患と密接に関連しており、特に低度の全身性炎症（メタフラミンテーション）が多くの慢性疾患にリンクしていることが示されています（doc:MED-4202 chunk:0）。この炎症は、肥満や生活習慣に関連する要因から引き起こされることがあり、肥満は慢性疾患の一つの指標として機能する可能性があります（doc:MED-4202 chunk:1）。さらに、現代のポスト工業環境やライフスタイルが、炎症を引き起こす普遍的な原因であることも指摘されています（doc:MED-4202 chunk:2）。
+
+### 分からないこと
+具体的にどのようなメカニズムで炎症が慢性疾患を引き起こすのか、またはどの程度の炎症が慢性疾患に影響を与えるのかについては、詳細な情報が提供されていないため、明確には分かりません。","doc=MED-3705 score=0.652 | discuss unique aspects of the inflammatory response and its evolutionary history that can help explain the association between inflammation and modern human diseases.
+doc=MED-4202 score=0.644 | inflammation, some of which are associated with obesity, but some of which are not, have now been identified. The most common of these have been nutritive related, suggesting that there could still be a relationship, eit…
+doc=MED-4202 score=0.640 | Non-nutrient causes of low-grade, systemic inflammation: support for a 'canary in the mineshaft' view of obesity in chronic disease. A form of low-grade, systemic inflammation ('metaflammation') is linked to many types o…","['MED-3705', 'MED-4202', 'MED-4202', 'MED-4627', 'MED-4202', 'MED-4127', 'MED-2797', 'MED-4627']",52.14062500090222,6.696959000692004,58.83758400159422,4818.206543999622,4877.184835999287
+128,beir_nfcorpus_cs128,12,腸内細菌叢（マイクロバイオーム）は免疫にどう影響する？,How does the gut microbiome influence immunity?,8,"### 分かること
+腸内細菌叢（マイクロバイオーム）は、免疫系に対して重要な影響を与えることが分かっています。具体的には、腸内の微生物は、免疫細胞と相互作用し、局所的な免疫応答だけでなく、全身的な免疫応答にも関与しています（doc:MED-3108 chunk:0）。また、腸内細菌のバランスが崩れると、有益な微生物と有害な微生物の間の微妙な恒常性が乱れ、炎症性疾患を引き起こす可能性があることも示されています（doc:MED-3108 chunk:1）。
+
+### 分からないこと
+腸内細菌叢が免疫に与える具体的なメカニズムや、どのような特定の微生物が免疫応答にどのように影響を与えるかについての詳細は、コンテキストには記載されていません。また、腸内細菌叢の変化が特定の疾患にどのように関連しているかについても、具体的な情報は提供されていません（doc:MED-3673 chunk:1）。","doc=MED-3108 score=0.752 | same sites, and to the immune responses against harmful organisms and their products. The composition of the microbiota is influenced by immune cells as well as external environmental factors, especially the use of antib…
+doc=MED-3108 score=0.715 | disruption of the delicate homeostasis between beneficial and harmful microorganisms and contribute to inflammatory pathologies. This review will discuss some of our current understanding of the impact of immune cells an…
+doc=MED-3108 score=0.702 | Epithelial barrier biology: good fences make good neighbours The external surfaces of the body, such as the skin and the gastrointestinal mucosal membrane, are an important line of defence preventing the invasion of micr…","['MED-3108', 'MED-3108', 'MED-3108', 'MED-3672', 'MED-3673', 'MED-3105', 'MED-3673', 'MED-3673']",51.623208999444614,8.416165999733494,60.03937499917811,5350.534336001147,5410.678295000253
+128,beir_nfcorpus_cs128,13,抗酸化物質が健康に影響する仕組み（仮説）は何？,What are the proposed mechanisms behind antioxidants and health?,8,"### 分かること
+抗酸化物質が健康に影響する仕組みについては、いくつかの仮説が存在します。まず、抗酸化物質は、酸素が生物にとって重要である一方で、反応性酸素種（ROS）による損傷を防ぐ役割を果たします。植物は光合成中に生成されるROSから自らを守るために抗酸化物質を使用しており、同様の酸化ストレスに人間の体もさらされています（doc:MED-4203 chunk:0）。これにより、抗酸化物質が体内の酸化的損傷を軽減し、加齢に伴う病理的変化を防ぐ可能性があると考えられています（doc:MED-4203 chunk:1）。
+
+また、抗酸化物質は内因性の抗酸化防御を強化することができるとされており、特に植物由来の食品が重要な役割を果たすと仮定されています（doc:MED-4687 chunk:2）。さらに、ビタミンCやEなどの抗酸化ビタミンが健康に寄与する可能性がある一方で、最近の疫学的証拠はこれらのビタミンが寿命を延ばすという主張を支持していないことも指摘されています（doc:MED-3452 chunk:1）。
+
+### 分からないこと
+抗酸化物質が具体的にどのようにして健康を維持するのか、またそのメカニズムがどの程度の効果を持つのかについては、まだ完全には解明されていません。特に、抗酸化物質の摂取がどのように病気の予防や進行に寄与するのか、またその効果が個々の健康状態や遺伝的要因にどのように依存するのかについては、さらなる研究が必要です（doc:MED-1496 chunk:3）。","doc=MED-5265 score=0.746 | partially prevented by dietary antioxidants.
+doc=MED-5020 score=0.727 | antioxidant and antiproliferative activities.
+doc=MED-4862 score=0.718 | potential source of natural food antioxidants.","['MED-5265', 'MED-5020', 'MED-4862', 'MED-4203', 'MED-1496', 'MED-3452', 'MED-4203', 'MED-4687']",51.75083399990399,10.274665999531862,62.02549999943585,6399.15117000055,6461.309252999854
+128,beir_nfcorpus_cs128,14,ビタミンDの高用量サプリ摂取にはリスクがある？,Are there risks to taking high-dose vitamin D supplements?,8,"### 分かること
+ビタミンDの高用量サプリメント摂取に関しては、リスクが低いとされています。具体的には、1日あたりの摂取量が10,000 IU以下であれば、ビタミンDの血中濃度が毒性の可能性がある範囲（200 ng/ml）を超えることはないとされています（doc:MED-4570 chunk:1）。また、ビタミンDの摂取量が高い場合でも、毒性のリスクは低いとされており、最適なビタミンDの状態を達成するためには、1,000 IU以上の摂取が推奨されています（doc:MED-4573 chunk:1）。
+
+### 分からないこと
+ビタミンDの高用量摂取に関する個々の反応には大きなばらつきがあるため、特定の個人におけるリスクや効果については明確には分かりません（doc:MED-4573 chunk:1）。また、ビタミンDの摂取が引き起こす可能性のある健康への影響については、さらなる研究が必要とされています（doc:MED-714）。","doc=MED-4570 score=0.731 | values above the lower-bound of the zone of potential toxicity (200 ng/ml). Unsupplemented all-source input was estimated at 3,300 IU/d. The supplemental dose ensuring that 97.5% of this population achieved a serum 25(OH…
+doc=MED-4573 score=0.729 | been recognized; whether all of these associations are causally related to low vitamin D status remains to be determined. To achieve optimal vitamin D status, daily intakes of at least 1000 IU or more of vitamin D are re…
+doc=MED-3987 score=0.696 | in oral and intramuscular administration of vitamin D and the effects across age, sex, and ethnicity, which this review was unable to verify.","['MED-4570', 'MED-4573', 'MED-3987', 'MED-4570', 'MED-714', 'MED-3987', 'MED-4573', 'MED-4573']",69.64950000110548,11.107499998615822,80.7569999997213,5567.249252999318,5648.273711000002
+128,beir_nfcorpus_cs128,15,カフェインの摂りすぎは有害？症状は？,"Can too much caffeine be harmful, and what are the symptoms?",8,"### 分かること
+カフェインの摂りすぎは有害であり、主な症状には以下が含まれます：
+- 不安（anxiety）
+- 不眠（insomnia）
+- 震え（tremulousness）
+- 動悸（palpitations）
+- 骨の喪失（bone loss）
+- 骨折のリスク増加（possibly increased risk of fractures）【doc:MED-5244】【doc:MED-2155】。
+
+### 分からないこと
+具体的なカフェインの摂取量がどの程度から有害になるのか、また、個々の健康状態による影響の違いについては、コンテキストには記載されていません。","doc=MED-5244 score=0.702 | have to be weighed against potential risks (which are mostly related to its high caffeine content) including anxiety, insomnia, tremulousness, and palpitations, as well as bone loss and possibly increased risk of fractur…
+doc=MED-2155 score=0.702 | have to be weighed against potential risks (which are mostly related to its high caffeine content) including anxiety, insomnia, tremulousness, and palpitations, as well as bone loss and possibly increased risk of fractur…
+doc=MED-2155 score=0.689 | diseases. A daily intake of ∼2 to 3 cups of coffee appears to be safe and is associated with neutral to beneficial effects for most of the studied health outcomes. However, most of the data on coffee's health effects are…","['MED-5244', 'MED-2155', 'MED-2155', 'MED-5244', 'MED-5255', 'MED-5252', 'MED-5255', 'MED-1622']",22.621750000325846,9.084332999918843,31.70608300024469,3650.4029179995996,3682.3889600000257
+128,beir_nfcorpus_cs128,16,人工甘味料は安全？エビデンス的には？,"Are artificial sweeteners safe, according to the evidence?",8,"### 分かること
+人工甘味料の安全性については、科学者の間で意見が分かれており、様々な研究が行われています。一部の研究では、人工甘味料が「すべての条件下で安全」とされる一方で、他の研究では「どんな量でも危険」とされることもあります（doc:MED-1625 chunk:1）。動物実験では、人工甘味料が体重増加や脳腫瘍、膀胱癌などの健康リスクを引き起こすことが示されています（doc:MED-1625 chunk:0）。また、人工甘味料と特定の病気（リンパ腫、白血病、癌、慢性疲労症候群など）との関係についても科学者の間で意見が分かれています（doc:MED-5054 chunk:1）。
+
+### 分からないこと
+人工甘味料が全ての人にとって安全かどうか、またその影響が個々の健康状態や体質によって異なるかどうかについては、明確な結論が出ていません。特に、特定の健康問題を抱える人々に対する影響については、さらなる研究が必要です（doc:MED-5054 chunk:0）。","doc=MED-1625 score=0.780 | these substances with conclusions ranging from “safe under all conditions” to “unsafe at any dose”. Scientists are divided in their views on the issue of artificial sweetener safety. In scientific as well as in lay publi…
+doc=MED-5054 score=0.747 | these substances. This article provides an overview of types of artificial sweeteners, sweetener history, chemical structure, biological fate, physiological effects, published animal and human studies, and current standa…
+doc=MED-1625 score=0.725 | a food additive that duplicates the effect of sugar in taste, but usually has less food energy. Besides its benefits, animal studies have convincingly proven that artificial sweeteners cause weight gain, brain tumors, bl…","['MED-1625', 'MED-5054', 'MED-1625', 'MED-5054', 'MED-1626', 'MED-1625', 'MED-5054', 'MED-4120']",52.75933399934729,5.047041000580066,57.80637499992736,6618.972960000974,6677.004085999215
+128,beir_nfcorpus_cs128,17,ホルモンへの影響が気になる人にとって大豆は安全？,Is soy safe for people concerned about hormones?,8,"### 分かること
+1. 大豆の摂取は、特に閉経後の女性において、乳がんリスクを低下させる可能性があることが示されています（doc:MED-841 chunk:3、doc:MED-841 chunk:2）。
+2. 大豆由来のフィトエストロゲンは、抗癌作用や心臓保護作用があるとされており、特に閉経期のホルモン補充の代替としての利用が報告されています（doc:MED-5115 chunk:0）。
+3. 大豆の摂取が男性のテストステロンやエストロゲンレベルに影響を与えないという臨床的証拠も存在します（doc:MED-4755 chunk:0）。
+
+### 分からないこと
+1. 大豆がホルモンに与える影響が、個々の健康状態やホルモン受容体の状態によってどのように変わるかについての詳細は不明です。
+2. 大豆の摂取が他のホルモン関連の健康問題にどのように影響するかについての具体的なデータは提供されていません。","doc=MED-841 score=0.716 | The association between soy and breast cancer risk did not differ according to estrogen receptor (ER)/progesterone receptor (PR) status, but the estimated intake of soy isoflavones showed an inverse association only amon…
+doc=MED-5115 score=0.708 | Genistein genotoxicity: critical considerations of in vitro exposure dose. The potential health benefits of soy-derived phytoestrogens include their reported utility as anticarcinogens, cardioprotectants and as hormone r…
+doc=MED-841 score=0.693 | we found a significant inverse association between soy intake and breast cancer risk, with a dose-response relationship (odds ratios (OR) (95% confidence interval (CI)) for the highest vs the lowest intake quartile: 0.36…","['MED-841', 'MED-5115', 'MED-841', 'MED-753', 'MED-4755', 'MED-4786', 'MED-841', 'MED-5114']",50.59770800107799,8.788874998572282,59.38658299965027,4547.118294000029,4606.578461000026
+128,beir_nfcorpus_cs128,18,ターメリックって体に良いの？,Is turmeric good for you?,8,"### 分かること
+ターメリック（ウコン）は、体に良い影響を与える可能性があることが示されています。具体的には、ターメリックに含まれる成分であるクルクミンが、抗炎症作用や抗癌作用、抗糖尿病作用などの多くの生物学的活動を持つことが研究されています（doc:MED-2825 chunk:0、doc:MED-2783 chunk:2）。さらに、ターメリックは慢性疾患、例えば癌や糖尿病、アルツハイマー病に対する治療効果が期待されていることも言及されています（doc:MED-2794 chunk:0）。
+
+### 分からないこと
+ターメリックの消費が具体的にどの程度の健康効果をもたらすかについては、疫学的な情報が少ないため、明確には分かりません（doc:MED-2794 chunk:1）。また、ターメリックの全ての健康効果がクルクミンによるものなのか、他の成分によるものなのかも不明です（doc:MED-2825 chunk:0）。","doc=MED-2794 score=0.760 | Dietary turmeric potentially reduces the risk of cancer. Turmeric, a plant rhizome that is often dried, ground and used as a cooking spice, has also been used medicinally for several thousand years. Curcumin, the phytoch…
+doc=MED-2794 score=0.737 | such as diabetes, Alzheimer's, and cancer. Though many researchers are investigating turmeric/curcumin in cancer therapy, there is little epidemiologic information on the effects of turmeric consumption. With limited ava…
+doc=MED-2783 score=0.730 | to modulate numerous cell-signaling pathways. In clinical trials, turmeric has shown efficacy against numerous human ailments including lupus nephritis, cancer, diabetes, irritable bowel syndrome, acne, and fibrosis. Thu…","['MED-2794', 'MED-2794', 'MED-2783', 'MED-2825', 'MED-2794', 'MED-2783', 'MED-2783', 'MED-2825']",52.01920900071855,6.774707999284146,58.79391700000269,5543.921918999331,5602.807043998837
+128,beir_nfcorpus_cs128,19,糖尿病に一番良い食事って何？,Best diet for diabetes?,8,"### 分かること
+糖尿病に対して有効な食事として、以下の点が挙げられます。
+
+1. **ベジタリアンおよびビーガンダイエット**: これらの食事は、2型糖尿病の予防と管理において重要な利点があるとされています。特に、植物ベースの低脂肪食は、体重、血糖値、心血管リスクの管理に効果的であることが示されています（doc:MED-4389、doc:MED-4984）。
+
+2. **食物繊維と植物性タンパク質の摂取**: 植物ベースの食事は、飽和脂肪の摂取を減少させ、高GI食品の摂取を抑えることが推奨されています。また、食物繊維の摂取を増やすことが血糖値の管理に寄与することが示されています（doc:MED-4984）。
+
+3. **地中海食**: 地中海食も、適切に調整されれば糖尿病の予防に有益な栄養選択肢となる可能性があります（doc:MED-1404）。
+
+### 分からないこと
+- 糖尿病に最も適した具体的な食事メニューやレシピについては、コンテキストには記載されていません。
+- 各食事法の効果の詳細な比較や、個々の健康状態に基づく最適な食事法についての情報は提供されていません。","doc=MED-4389 score=0.649 | Usefulness of vegetarian and vegan diets for treating type 2 diabetes. Significant benefits for diabetes prevention and management have been observed with vegetarian and especially vegan diets. This article reviews obser…
+doc=MED-1681 score=0.639 | their diet and lifestyle was updated periodically. A low-risk group was defined according to a combination of five variables: a bodymass index (the weight in kilograms divided by the square of the height in meters) of le…
+doc=MED-1335 score=0.631 | Medicine © 2012 Diabetes UK.","['MED-4389', 'MED-1681', 'MED-1335', 'MED-4984', 'MED-1404', 'MED-4984', 'MED-1404', 'MED-2570']",44.184083000800456,7.84604199907335,52.030124999873806,7117.825878000076,7170.23279499881
+128,beir_nfcorpus_cs128,20,炎症に悪い食べ物は何？,What foods are bad for inflammation?,8,"### 分かること
+炎症に悪い食べ物についての具体的な情報はコンテキストには記載されていませんが、いくつかの食事パターンが炎症に与える影響については言及されています。特に、伝統的な地中海食は、果物、野菜、豆類、穀物を豊富に含み、抗炎症効果があるとされています（doc:MED-4627 chunk:1）。また、果物や野菜、全粒粉の摂取が炎症のリスクと逆相関があることが示されています（doc:MED-4349 chunk:0）。
+
+### 分からないこと
+具体的にどの食べ物が炎症を引き起こすか、または悪化させるかについては、コンテキストには明記されていません。したがって、炎症に悪い食べ物のリストや具体的な例は提供できません。","doc=MED-4349 score=0.680 | Anti-inflammatory effects of plant-based foods and of their constituents. Inflammation is a pathological condition underlying a number of diseases including cardiovascular diseases, cancer, and chronic inflammatory disea…
+doc=MED-4627 score=0.672 | unison. Significant dietary influences have been established for glycemic index (GI) and load (GL), fiber, fatty acid composition, magnesium, carotenoids, and flavonoids. A traditional Mediterranean dietary pattern, whic…
+doc=MED-4349 score=0.652 | strongly affect inflammatory processes. Primarily the intake of fruit and vegetables as well as of whole wheat is inversely associated with the risk of inflammation. In addition to observational studies there are also da…","['MED-4349', 'MED-4627', 'MED-4349', 'MED-4349', 'MED-4627', 'MED-2269', 'MED-4627', 'MED-4337']",68.94620899947768,8.356541000466677,77.30274999994435,3622.2085429999424,3699.795959999392
+256,beir_nfcorpus_cs256,1,LDLコレステロールとは何で、なぜ重要なの？,What is LDL cholesterol and why does it matter?,8,"LDLコレステロール（低密度リポタンパク質コレステロール）とは、血液中に存在する脂質の一種で、主にコレステロールを運搬する役割を持っています。LDLは、体内の細胞にコレステロールを供給する一方で、過剰なLDLコレステロールは動脈硬化を引き起こす原因となることがあります。動脈硬化は心血管疾患のリスクを高めるため、LDLコレステロールの管理が重要です（doc:MED-1428）。
+
+分かること：
+- LDLコレステロールは血液中の脂質であり、細胞にコレステロールを供給する役割がある（doc:MED-1428）。
+- LDLコレステロールの過剰は動脈硬化を引き起こし、心血管疾患のリスクを高める（doc:MED-1428）。
+- LDLコレステロールの理想的な範囲は50〜70 mg/dlであり、これを下回ることが望ましい（doc:MED-1428）。
+
+分からないこと：
+- LDLコレステロールの具体的な測定方法や、個々の健康状態に応じた最適な管理方法についての詳細は示されていない。
+- LDLコレステロールの影響を受ける他の要因（遺伝、生活習慣など）についての情報は提供されていない。","doc=MED-1882 score=0.698 | gemfibrozil were significant, independent predictors of new CHD events. For total LDL and HDL particles, odds ratios predicting CHD benefit were 1.28 (95% CI, 1.12 to 1.47) and 0.71 (95% CI, 0.61 to 0.81), respectively. …
+doc=MED-1428 score=0.652 | Optimal low-density lipoprotein is 50 to 70 mg/dl: lower is better and physiologically normal. The normal low-density lipoprotein (LDL) cholesterol range is 50 to 70 mg/dl for native hunter-gatherers, healthy human neona…
+doc=MED-4352 score=0.610 | Effects of dietary protein on composition and metabolism of plasma lipoproteins in rabbits. Changes in the concentration and composition of serum VLDL, LDL, and HDL were studied in rabbits transferred from Chow diets to …","['MED-1882', 'MED-1428', 'MED-4352', 'MED-4353', 'MED-1884', 'MED-5149', 'MED-1884', 'MED-4296']",59.122708000359125,12.42962499964051,71.55233299999963,6856.362294000064,6928.037669000332
+256,beir_nfcorpus_cs256,2,ビタミンB12を多く含む一般的な食品は？,What are common dietary sources of vitamin B12?,8,"### 分かること
+ビタミンB12を多く含む一般的な食品には、以下のような動物性食品があります：
+- 肉（特に羊肉や鶏肉）
+- 牛乳
+- 卵
+- 魚
+- 貝類（シェルフィッシュ）  
+これらの食品は、ビタミンB12の主要な食事源とされています（doc:MED-5131 chunk:0, doc:MED-981 chunk:1）。
+
+また、ビタミンB12を強化した朝食用シリアルも、特にベジタリアンや高齢者にとって貴重なビタミンB12の供給源となります（doc:MED-5131 chunk:1）。
+
+### 分からないこと
+具体的な食品名や、各食品に含まれるビタミンB12の量については、コンテキストには記載されていないため、詳細は不明です。また、植物性食品の中でビタミンB12を含むものについても、具体的な情報は提供されていません。","doc=MED-981 score=0.706 | usual dietary source of vitamin B12 is animal products and those who choose to omit or restrict these products are destined to become vitamin B12 deficient. At present, the available supplement, which is usually used for…
+doc=MED-5131 score=0.672 | Vitamin B12 sources and bioavailability. The usual dietary sources of vitamin B(12) are animal foods, meat, milk, egg, fish, and shellfish. As the intrinsic factor-mediated intestinal absorption system is estimated to be…
+doc=MED-4511 score=0.640 | Metabolic vitamin B12 status on a mostly raw vegan diet with follow-up using tablets, nutritional yeast, or probiotic supplements. BACKGROUND: Pure vegetarian diets might cause cobalamin deficiency due to lack of dietary…","['MED-981', 'MED-5131', 'MED-4511', 'MED-5131', 'MED-922', 'MED-5129', 'MED-4683', 'MED-5129']",57.395249999899534,19.07404099983978,76.46929099973931,5533.85562800031,5611.283210999318
+256,beir_nfcorpus_cs256,3,食物繊維は血糖値にどう影響する？,How does fiber affect blood sugar levels?,8,"### 分かること
+食物繊維は血糖値に対して以下のような影響を与えることが分かります：
+
+1. **血糖値の低下**: 高食物繊維の食事は、空腹時血糖（FBG）を低下させることが示されています。具体的には、高繊維食がFBGを-0.32 mmol/L（95% CI -0.49 to -0.15）低下させることが報告されています（doc:MED-2145）。
+   
+2. **インスリン感受性の向上**: 高炭水化物・高食物繊維の食事は、インスリン感受性を向上させることがあり、これにより血糖の処理が改善される可能性があります（doc:MED-1609）。
+
+3. **長期的な血糖コントロールの改善**: 高繊維食は、HbA1cやフルクトサミンといった長期的な血糖コントロールの指標を改善することが示されています（doc:MED-2145）。
+
+### 分からないこと
+1. **具体的なメカニズム**: 食物繊維がどのように血糖値やインスリン感受性に影響を与えるのか、その詳細なメカニズムについては明確には示されていません。
+
+2. **個人差**: 食物繊維の効果が個々の健康状態や食事内容によってどのように変わるかについての具体的なデータは不足しています。
+
+3. **最適な食物繊維の摂取量**: 血糖値に対する最適な食物繊維の摂取量については、さらなる研究が必要です。","doc=MED-2145 score=0.575 | (FBG) (-0.82, 95% CI -1.36 to -0.27) and insulin (-0.49, 95% CI -0.93 to -0.04). Pulses in low-GI diets (19 trials) lowered glycosylated blood proteins (GP), measured as HbA(1c) or fructosamine (-0.28, 95% CI -0.42 to -0…
+doc=MED-1609 score=0.557 | High-carbohydrate, high-fiber diets increase peripheral insulin sensitivity in healthy young and old adults. To examine extra-alimentary effects of high-carbohydrate, high-fiber (HCF) diets, insulin-mediated glucose disp…
+doc=MED-5230 score=0.557 | body mass index (whites: 77.8-72.2 pmol/L [11.2-10.4 microU/mL], P = .007; blacks: 92.4-82.6 pmol/L [13.3-11.9 microU/mL], P = .01) and 2-hour postglucose insulin adjusted for body mass index (whites: 261.1-234.7 pmol/L …","['MED-2145', 'MED-1609', 'MED-5230', 'MED-2529', 'MED-2978', 'MED-1710', 'MED-1582', 'MED-1232']",49.505208000482526,8.500791998812929,58.005999999295454,7664.125127999796,7722.224836999885
+256,beir_nfcorpus_cs256,4,飽和脂肪酸と不飽和脂肪酸の違いは？,What is the difference between saturated and unsaturated fat?,8,"### 分かること
+飽和脂肪酸と不飽和脂肪酸の違いについて、以下の点が分かります。
+
+1. **飽和脂肪酸**は、主に動物性脂肪に多く含まれ、体内でのインスリン感受性に悪影響を及ぼす可能性があることが示されています（doc:MED-1454）。
+2. **不飽和脂肪酸**（特に一価不飽和脂肪酸）は、飽和脂肪酸に比べてインスリン感受性を改善する効果があるとされています（doc:MED-1454）。
+3. 飽和脂肪酸の摂取が高い食事は、血中の低密度リポタンパク質コレステロール（LDL）を増加させることがある（doc:MED-1454）。
+
+### 分からないこと
+1. 飽和脂肪酸と不飽和脂肪酸の具体的な化学構造の違いや、どの食品にどの程度含まれているかについては、コンテキストには記載がありません。
+2. 飽和脂肪酸と不飽和脂肪酸の健康への影響の詳細なメカニズムについては、具体的な情報が不足しています。","doc=MED-5267 score=0.590 | in fat (especially saturated fat) and diets rich in monounsaturated fats improve endothelial function.
+doc=MED-1556 score=0.573 | meta-analysis of prospective epidemiologic studies showed that there is no significant evidence for concluding that dietary saturated fat is associated with an increased risk of CHD or CVD. More data are needed to elucid…
+doc=MED-4450 score=0.564 | = 1.41, 95% CI = 1.06 to 1.87, P-trend = 0.03) for saturated fat; (HR = 1.78, 95% CI = 1.35 to 2.32, P-trend = 0.01) for trans fat intake. Associations were similar, though did not achieve statistical significance, for b…","['MED-5267', 'MED-1556', 'MED-4450', 'MED-1454', 'MED-1552', 'MED-1238', 'MED-1454', 'MED-1063']",51.49241700019047,7.577915999718243,59.070332999908715,5970.654210999783,6029.8052950001875
+256,beir_nfcorpus_cs256,5,インターミッテント・ファスティング（断続的断食）とは？,What is intermittent fasting?,8,"### 分かること
+インターミッテント・ファスティング（断続的断食）についての具体的な情報はコンテキストには含まれていませんが、関連する食事法として「ダニエルファスト」が言及されています。このダニエルファストは、動物性食品や保存料を含まない食事を21日間行うもので、果物、野菜、全粒穀物、豆類、ナッツ、種子を含む食事法です（doc:MED-1617 chunk:0）。このような食事法は、代謝や心血管の健康に良い影響を与える可能性があるとされています（doc:MED-1620 chunk:1）。
+
+### 分からないこと
+インターミッテント・ファスティングの具体的な定義や方法、効果については、コンテキストには記載がないため、詳細は不明です。また、インターミッテント・ファスティングがどのように実施されるか、またその科学的根拠についても情報が不足しています。","doc=MED-1617 score=0.481 | fast, subjects reported to the lab for their post-intervention assessment (day 22). For both visits, subjects reported in a 12 hr fasted state, performing no strenuous physical activity during the preceding 24-48 hrs. At…
+doc=MED-1617 score=0.455 | Effect of a 21 day Daniel Fast on metabolic and cardiovascular disease risk factors in men and women Background Dietary modification via caloric restriction is associated with multiple effects related to improved metabol…
+doc=MED-1620 score=0.390 | and analyzed to examine the effects of following a 21-day Daniel Fast. Significant reductions were observed in LDL-C (100.6 ± 4.3 mg/dL vs. 80.0 ± 3.7 mg/dL), the LDL:HDL ratio (2.0 ± 0.1 vs. 1.7 ± 0.1), fasting blood gl…","['MED-1617', 'MED-1617', 'MED-1620', 'MED-3654', 'MED-1464', 'MED-5275', 'MED-2148', 'MED-4847']",19.080083000517334,6.259709000005387,25.33979200052272,4344.800460999977,4370.226252000066
+256,beir_nfcorpus_cs256,6,心臓の健康には緑茶とコーヒーどちらが良い？,Is green tea better than coffee for heart health?,8,"### 分かること
+1. **緑茶の心臓健康への影響**: 緑茶の消費は、健康な個人において血管内皮機能に急性の有益な効果をもたらすことが示されています。具体的には、緑茶を摂取した際に、上腕動脈の流れ媒介性拡張（FMD）が有意に増加したという結果があります（doc:MED-1645 chunk:1）。
+2. **コーヒーの影響**: コーヒーについては、心臓病リスクに関する証拠が混在しており、特に4杯以上のコーヒーを飲む人において急性心筋梗塞のリスクがわずかに増加する可能性が示唆されていますが、全体的な死亡リスクには大きな影響を与えないとされています（doc:MED-1621 chunk:0）。
+
+### 分からないこと
+1. **コーヒーと緑茶の直接比較**: 緑茶とコーヒーの心臓健康に対する効果を直接比較した研究は見当たらないため、どちらがより良いかを断定することはできません。
+2. **長期的な影響**: 緑茶やコーヒーの長期的な消費が心臓健康に与える影響についての具体的なデータは示されていないため、長期的な健康効果については不明です。","doc=MED-1645 score=0.741 | P<0.02), whereas it did not change significantly with caffeine (increase by 1.72%, peak at 30 min, P=NS). Neither tea nor caffeine had any effect on high-sensitivity C-reactive protein, Il-6, Il-1b, total plasma antioxid…
+doc=MED-1645 score=0.702 | The acute effect of green tea consumption on endothelial function in healthy individuals. BACKGROUND: Tea consumption is associated with decreased cardiovascular risk. Flow-mediated dilatation (FMD) of the brachial arter…
+doc=MED-5052 score=0.658 | Can green tea do that? A literature review of the clinical evidence. OBJECTIVE: Habitual green tea consumption has long been associated with health benefits including chemoprevention and cardiovascular protection. This n…","['MED-1645', 'MED-1645', 'MED-5052', 'MED-4775', 'MED-1637', 'MED-4776', 'MED-5257', 'MED-1621']",47.23345799902745,4.770042000018293,52.003499999045744,6436.330542999713,6488.470709999092
+256,beir_nfcorpus_cs256,7,減量には低糖質と低脂質のどちらが効果的？,Which is more effective for weight loss: low-carb or low-fat diets?,8,"### 分かること
+1. 低糖質ダイエットと高糖質ダイエットの比較において、体重減少は両者で似たような結果（約4.0 kgの減少）が得られたが、低糖質ダイエットはLDLコレステロールや総コレステロール-HDL比の減少において優れた効果を示した（doc:MED-4515）。
+2. 低糖質ダイエットは心血管疾患のリスク因子を改善する効果があり、体重減少にも寄与することが示されている（doc:MED-2586）。
+3. 低糖質ダイエットは、体重減少だけでなく、血圧や血中脂質の改善にも寄与することがある（doc:MED-1616）。
+
+### 分からないこと
+1. 低糖質ダイエットと低脂質ダイエットの長期的な健康への影響については、明確な結論が出ていない（doc:MED-2586）。
+2. どちらのダイエットがより効果的かは、個々の体質やライフスタイルによって異なる可能性があるため、一般的な結論を出すことは難しい。","doc=MED-4515 score=0.656 | Weight loss was similar for both diets (approximately 4.0 kg). However, reductions in LDL-C concentration and total cholesterol-HDL-C and apolipoprotein B-apolipoprotein AI ratios were greater for the low-carbohydrate co…
+doc=MED-4880 score=0.644 | the low-carb diet compared with AIN-93G (experiment 2). CONCLUSION: Restricted feeding and a low-carb diet are beneficial for alleviating cardiovascular disease risk factors, and their effects are additive, restricted fe…
+doc=MED-4515 score=0.630 | The effect of a plant-based low-carbohydrate (""Eco-Atkins"") diet on body weight and blood lipid concentrations in hyperlipidemic subjects. BACKGROUND: Low-carbohydrate, high-animal protein diets, which are advocated for …","['MED-4515', 'MED-4880', 'MED-4515', 'MED-2586', 'MED-1616', 'MED-4880', 'MED-4514', 'MED-3149']",58.08266699932574,6.838499999503256,64.921166998829,5883.084127000984,5948.110877998261
+256,beir_nfcorpus_cs256,8,筋肉づくりにおいて植物性たんぱく質と動物性たんぱく質はどう違う？,How does plant protein compare with animal protein for muscle building?,8,"### 分かること
+1. **摂取量の違い**: ベルギーの調査によると、動物性たんぱく質の摂取量は1日あたり47gで、植物性たんぱく質は25gであった。動物性たんぱく質は主に肉から供給され、植物性たんぱく質は主に穀物から供給されている（doc:MED-4258 chunk:0）。
+2. **体重との関連**: 植物性たんぱく質の摂取はBMIやウエスト周囲径（WC）と逆相関があり、動物性たんぱく質はBMIやWCと正の相関があることが示されている（doc:MED-4258 chunk:1、doc:MED-1446 chunk:1）。
+3. **健康への影響**: 植物性たんぱく質は肥満のリスクを低下させる可能性があり、動物性たんぱく質は肥満と関連していることが示唆されている（doc:MED-1446 chunk:1）。
+
+### 分からないこと
+1. **筋肉づくりにおける具体的な効果**: 植物性たんぱく質と動物性たんぱく質が筋肉づくりにどのように具体的に影響するかについての詳細な情報は提供されていない。
+2. **各たんぱく質のアミノ酸プロファイル**: 植物性と動物性のたんぱく質のアミノ酸の質やバランスについての情報は含まれていないため、筋肉の合成における効果の違いを評価することはできない。","doc=MED-4258 score=0.566 | Both in males and females, plant protein intake was inversely associated with BMI (males: β = - 0·036; P < 0·001; females: β = - 0·046; P = 0·001) and WC (male: β = - 0·137; P < 0·001; female: β = - 0·096; P = 0·024). In…
+doc=MED-1807 score=0.543 | the association was mainly attributable to protein from red and processed meat and poultry rather than from fish and dairy sources. There was no overall association between intake of plant protein and subsequent changes …
+doc=MED-4258 score=0.523 | Plant and animal protein intake and its association with overweight and obesity among the Belgian population. The objective of the present study was to assess animal and plant protein intakes in the Belgian population an…","['MED-4258', 'MED-1807', 'MED-4258', 'MED-1250', 'MED-4163', 'MED-1250', 'MED-1446', 'MED-4615']",60.355041998263914,9.146833001068444,69.50187499933236,7437.9148360003455,7507.55037899944
+256,beir_nfcorpus_cs256,9,オリーブオイルはバターより健康に良い？その理由は？,Is olive oil healthier than butter? Why?,8,"### 分かること
+オリーブオイルは、特にエクストラバージンオリーブオイルが心血管疾患のリスクを低下させることに関連しているという研究結果があります。例えば、PREDIMED研究では、オリーブオイルの摂取が心血管疾患や死亡リスクを減少させることが示されています。具体的には、エクストラバージンオリーブオイルの摂取が心血管疾患のリスクを39%低下させることが報告されています（doc:MED-1390）。また、オリーブオイルに含まれるフェノール化合物が炎症を抑える効果を持つことも示されています（doc:MED-5273）。
+
+### 分からないこと
+バターと比較してオリーブオイルがどの程度健康に良いか、具体的な比較データは提供されていません。また、バターの健康への影響についての情報もコンテキストには含まれていないため、オリーブオイルがバターよりも健康に良いかどうかを断定することはできません。","doc=MED-5263 score=0.627 | to the protective role of its phenolic components, including those of extra virgin olive oil.
+doc=MED-1373 score=0.604 | The role of virgin olive oil components in the modulation of endothelial function. The endothelium is involved in many of the processes related to the development of atherosclerosis, which is considered an inflammatory d…
+doc=MED-1390 score=0.601 | Olive oil intake and risk of cardiovascular disease and mortality in the PREDIMED Study Background It is unknown whether individuals at high cardiovascular risk sustain a benefit in cardiovascular disease from increased …","['MED-5263', 'MED-1373', 'MED-1390', 'MED-5273', 'MED-1390', 'MED-5268', 'MED-4006', 'MED-5273']",30.62554200005252,8.977207999123493,39.60274999917601,5085.6620440008555,5125.338084999385
+256,beir_nfcorpus_cs256,10,全粒穀物と精製穀物の違いは？,What’s the difference between whole grains and refined grains?,8,"### 分かること
+全粒穀物と精製穀物の主な違いは、栄養成分の含有量と健康への影響にあります。全粒穀物は、穀物の外皮や胚芽を含んでおり、食物繊維、ビタミン、ミネラル、抗酸化物質が豊富です（doc:MED-2022）。これに対して、精製穀物は加工の過程でこれらの栄養素が失われてしまいます。全粒穀物の摂取は、がん、心血管疾患、糖尿病、肥満のリスクを低下させることが示されています（doc:MED-2022）。また、全粒穀物の摂取は体重管理にも寄与する可能性があります（doc:MED-1308）。
+
+### 分からないこと
+全粒穀物と精製穀物の具体的な栄養成分の違いや、どの程度の摂取が健康に最も良い影響を与えるかについては、詳細なデータが不足しています。また、全粒穀物が体重管理にどのように寄与するかについてのメカニズムも完全には解明されていません（doc:MED-1305）。","doc=MED-1322 score=0.504 | Whole grain and refined grain consumption and the risk of type 2 diabetes: a systematic review and dose-response meta-analysis of cohort studies. Several studies have suggested a protective effect of intake of whole grai…
+doc=MED-2022 score=0.497 | Whole grains and human health. Epidemiological studies find that whole-grain intake is protective against cancer, CVD, diabetes, and obesity. Despite recommendations to consume three servings of whole grains daily, usual…
+doc=MED-1305 score=0.496 | Whole grain intake in relation to body weight: from epidemiological evidence to clinical trials. This viewpoint aims to 1) review the available scientific literature on the relationship between whole grain consumption an…","['MED-1322', 'MED-2022', 'MED-1305', 'MED-1327', 'MED-1308', 'MED-1305', 'MED-5154', 'MED-1302']",58.94583299959777,11.588542000026791,70.53437499962456,4993.898917999104,5064.76554299843
+256,beir_nfcorpus_cs256,11,炎症は慢性疾患とどう関係する？,How does inflammation relate to chronic disease?,8,"### 分かること
+炎症は慢性疾患と密接に関連していることが分かります。特に、低度の全身性炎症（「メタフラミン」）は、肥満や心血管疾患、2型糖尿病、癌などの多くの慢性疾患と関連しているとされています（doc:MED-4202）。また、現代の環境やライフスタイルが炎症を引き起こし、これが慢性疾患のリスクを高める要因となっていることも示唆されています（doc:MED-3705）。
+
+### 分からないこと
+炎症が慢性疾患にどのように具体的に影響を与えるのか、またそのメカニズムについては、まだ完全には解明されていない部分が多いです。特に、炎症と慢性疾患の関係がどのように進行するのか、またそれに対する具体的な治療法や予防策については、さらなる研究が必要です（doc:MED-3705）。","doc=MED-4627 score=0.615 | with typical North American and Northern European dietary patterns in most observational and interventional studies and may become the diet of choice for diminishing chronic inflammation in clinical practice.
+doc=MED-4202 score=0.614 | Non-nutrient causes of low-grade, systemic inflammation: support for a 'canary in the mineshaft' view of obesity in chronic disease. A form of low-grade, systemic inflammation ('metaflammation') is linked to many types o…
+doc=MED-2797 score=0.581 | by the metabolic syndrome, innate immunity and inflammaging are some of the more recent arguments in favor of the inflammatory theory of OA and highlighted in this review. Copyright © 2012 Osteoarthritis Research Society…","['MED-4627', 'MED-4202', 'MED-2797', 'MED-3705', 'MED-4269', 'MED-1578', 'MED-4844', 'MED-1319']",69.0136250013893,31.104332998438622,100.11795799982792,4759.990044000006,4860.279460001038
+256,beir_nfcorpus_cs256,12,腸内細菌叢（マイクロバイオーム）は免疫にどう影響する？,How does the gut microbiome influence immunity?,8,"### 分かること
+腸内細菌叢（マイクロバイオーム）は免疫に対して重要な影響を与えることが分かっています。具体的には、腸内の免疫細胞、特に腸内上皮リンパ球（IEL）が、腸のバリア機能を維持し、共生微生物に対する耐性を促進し、有害な微生物に対する免疫応答を引き起こす役割を果たしています（doc:MED-3108 chunk:0）。また、腸内細菌叢の構成は、免疫細胞や外部環境要因（抗生物質の使用や食事）によって影響を受けることが示されています（doc:MED-3108 chunk:0、doc:MED-1413 chunk:0）。さらに、腸内の免疫系は、病原体に対して反応しつつ、食物抗原や共生微生物に対しては比較的反応しない能力を持っていることが重要です（doc:MED-3709 chunk:0）。
+
+### 分からないこと
+腸内細菌叢が免疫に与える影響の具体的なメカニズムや、どのようにして腸内細菌叢の変化が慢性炎症やアレルギーの発症に寄与するのかについては、詳細な情報が不足しています。また、腸内細菌叢の変化がどの程度、個々の健康状態や病気の進行に影響を与えるかについても、明確な結論は出ていないようです（doc:MED-3673 chunk:1、doc:MED-3709 chunk:0）。","doc=MED-3108 score=0.699 | Epithelial barrier biology: good fences make good neighbours The external surfaces of the body, such as the skin and the gastrointestinal mucosal membrane, are an important line of defence preventing the invasion of micr…
+doc=MED-3672 score=0.694 | 99th Dahlem Conference on Infection, Inflammation and Chronic Inflammatory Disorders: Psycho-neuroimmunology and the intestinal microbiota: clinical observations and basic mechanisms This is a rapidly emerging field. The…
+doc=MED-3673 score=0.682 | an altered intestinal microbiota, mucosal barrier dysfunction, and aberrant intestinal immunity contribute to the pathogenesis of CFS, therapeutic efforts to modify gut microbiota could be a means to modulate the develop…","['MED-3108', 'MED-3672', 'MED-3673', 'MED-3709', 'MED-1413', 'MED-3105', 'MED-3103', 'MED-4640']",66.95541699991736,13.314915999217192,80.27033299913455,8275.470920998487,8355.88833699876
+256,beir_nfcorpus_cs256,13,抗酸化物質が健康に影響する仕組み（仮説）は何？,What are the proposed mechanisms behind antioxidants and health?,8,"### 分かること
+抗酸化物質が健康に影響する仕組みについては、いくつかの仮説が存在します。まず、抗酸化物質は、酸素が生物にとって重要である一方で、反応性酸素種（ROS）によって生体内の重要な部位を損傷することに対抗する役割を果たします。植物は光合成中に生成されるROSから自らを守るために抗酸化物質を使用しており、人間の体も同様の酸化ストレスにさらされています（doc:MED-4203）。さらに、抗酸化物質は、細胞内の抗酸化酵素の活性を上昇させることによって、内因性の抗酸化防御を強化する可能性があるとされています（doc:MED-3452）。また、植物由来の抗酸化物質が豊富な食事が人間の健康維持に重要な役割を果たすという仮説もあります（doc:MED-4203）。
+
+### 分からないこと
+抗酸化物質が健康に与える影響の具体的なメカニズムや、どのようにしてそれが病気の予防や進行を抑制するのかについては、まだ完全には解明されていません。特に、抗酸化ビタミンの補充が健康にどのように寄与するか、または逆に有害である可能性についてのエビデンスは一貫していないため、さらなる研究が必要です（doc:MED-3452）。","doc=MED-4862 score=0.718 | potential source of natural food antioxidants.
+doc=MED-1496 score=0.652 | occur in ND. The interaction of genes with their environment, may explain ND. Although OS has received much attention over the years, which increased the number of scientific works on antioxidant interventions, no one kn…
+doc=MED-4203 score=0.633 | Evolution of dietary antioxidants. Oxygen is vital for most organisms but, paradoxically, damages key biological sites. Oxygenic threat is met by antioxidants that evolved in parallel with our oxygenic atmosphere. Plants…","['MED-4862', 'MED-1496', 'MED-4203', 'MED-3452', 'MED-3452', 'MED-5083', 'MED-2705', 'MED-4206']",35.96025000115333,9.677791000285652,45.63804100143898,8372.613463001471,8418.412171000455
+256,beir_nfcorpus_cs256,14,ビタミンDの高用量サプリ摂取にはリスクがある？,Are there risks to taking high-dose vitamin D supplements?,8,"### 分かること
+ビタミンDの高用量サプリメント摂取には、リスクがある可能性があるが、一般的には高用量の摂取による毒性のリスクは低いとされています。具体的には、1日あたりの摂取量が10,000 IU以下であれば、血中の25(OH)D濃度が潜在的な毒性の下限（200 ng/ml）を超えることはないとされています（doc:MED-4570）。また、ビタミンDの摂取量が高い場合でも、個人差が大きく、同じ摂取量に対する反応は異なることが指摘されています（doc:MED-4573）。
+
+### 分からないこと
+ビタミンDの高用量摂取が特定の健康状態や個人にどのように影響するか、またはどのような条件下でリスクが増加するかについては、明確な結論が出ていない部分もあります。特に、ビタミンDの摂取がさまざまな非骨疾患に関連しているかどうかは、まだ因果関係が確立されていないため、さらなる研究が必要です（doc:MED-4573）。","doc=MED-4570 score=0.694 | Vitamin D supplement doses and serum 25-hydroxyvitamin D in the range associated with cancer prevention. BACKGROUND: Studies indicate that intake of vitamin D in the range from 1,100 to 4,000 IU/d and a serum 25-hydroxyv…
+doc=MED-4573 score=0.694 | Low Vitamin D Status: Definition, Prevalence, Consequences and Correction Vitamin D is obtained from cutaneous production when 7-dehydrocholesterol is converted to vitamin D3 (cholecalciferol) by ultraviolet B radiation …
+doc=MED-3987 score=0.683 | Comparison of vitamin D2 and vitamin D3 supplementation in raising serum 25-hydroxyvitamin D status: a systematic review and meta-analysis Background: Currently, there is a lack of clarity in the literature as to whether…","['MED-4570', 'MED-4573', 'MED-3987', 'MED-3987', 'MED-3990', 'MED-3990', 'MED-4573', 'MED-714']",49.30529199918965,9.065166999789653,58.3704589989793,6378.021002999958,6436.58337800116
+256,beir_nfcorpus_cs256,15,カフェインの摂りすぎは有害？症状は？,"Can too much caffeine be harmful, and what are the symptoms?",8,"### 分かること
+カフェインの摂りすぎは有害である可能性があり、特に以下の症状が報告されています：
+- 不安（anxiety）
+- 不眠（insomnia）
+- 震え（tremulousness）
+- 動悸（palpitations）
+- 骨密度の低下（bone loss）や骨折のリスク増加（increased risk of fractures）【doc:MED-5244】【doc:MED-2155】。
+
+また、1日に約2〜3杯のコーヒーの摂取は安全とされ、健康に対して中立的または有益な効果があるとされていますが、カフェインの高摂取に伴うリスクも考慮する必要があります【doc:MED-5244】【doc:MED-2155】。
+
+### 分からないこと
+具体的にどの程度のカフェイン摂取が「摂りすぎ」とされるのか、また、個々の健康状態や体質によってどのように影響が異なるかについては、コンテキストには記載されていません。さらに、カフェインの摂取が他の健康問題にどのように関連するかについての詳細も不明です。","doc=MED-5244 score=0.689 | diseases. A daily intake of ∼2 to 3 cups of coffee appears to be safe and is associated with neutral to beneficial effects for most of the studied health outcomes. However, most of the data on coffee's health effects are…
+doc=MED-2155 score=0.689 | diseases. A daily intake of ∼2 to 3 cups of coffee appears to be safe and is associated with neutral to beneficial effects for most of the studied health outcomes. However, most of the data on coffee's health effects are…
+doc=MED-5255 score=0.659 | found between habitual caffeine intake and AF risk (P for overall trend = 0.015; P for nonlinearity = 0.27) in dose-response meta-analysis and the incidence of AF decreased by 6% (RR, 0.94; 95% CI, 0.90-0.99) for every 3…","['MED-5244', 'MED-2155', 'MED-5255', 'MED-1622', 'MED-5252', 'MED-5249', 'MED-1622', 'MED-5252']",54.45299999882991,10.659542000212241,65.11254199904215,7026.744419001261,7092.008835999877
+256,beir_nfcorpus_cs256,16,人工甘味料は安全？エビデンス的には？,"Are artificial sweeteners safe, according to the evidence?",8,"### 分かること
+人工甘味料の安全性については、科学者の間で意見が分かれています。いくつかの研究では、人工甘味料が体重増加や脳腫瘍、膀胱癌などの健康リスクを引き起こす可能性があることが示されています（doc:MED-1625）。また、長期間の使用が尿路腫瘍のリスクを高めるという研究結果もあります（doc:MED-5053）。一方で、人工甘味料はカロリーを抑えつつ甘さを提供するため、特に糖尿病患者などには有益であるとされることもあります（doc:MED-5054）。
+
+### 分からないこと
+人工甘味料の安全性に関する結論は一貫しておらず、特定の条件下で「安全」とされる場合もあれば、「どんな量でも危険」とされる場合もあります（doc:MED-1625）。また、人工甘味料の影響に関する研究は多岐にわたり、全ての研究結果が一致しているわけではないため、今後の研究が必要です。","doc=MED-5054 score=0.731 | The potential toxicity of artificial sweeteners. Since their discovery, the safety of artificial sweeteners has been controversial. Artificial sweeteners provide the sweetness of sugar without the calories. As public hea…
+doc=MED-1625 score=0.680 | Sugar substitutes: Health controversy over perceived benefits Sugar is an inseparable part of the food we consume. But too much sugar is not ideal for our teeth and waistline. There have been some controversial suggestio…
+doc=MED-4868 score=0.537 | Stevia (Stevia rebaudiana) a bio-sweetener: a review. Studies revealed that Stevia has been used throughout the world since ancient times for various purposes; for example, as a sweetener and a medicine. We conducted a s…","['MED-5054', 'MED-1625', 'MED-4868', 'MED-5056', 'MED-5053', 'MED-5057', 'MED-1707', 'MED-3497']",52.332457999000326,8.100375000140048,60.43283299914037,4854.39000200131,4915.0512519991025
+256,beir_nfcorpus_cs256,17,ホルモンへの影響が気になる人にとって大豆は安全？,Is soy safe for people concerned about hormones?,8,"### 分かること
+1. 大豆の摂取が高いアジアの女性において、乳がんリスクが低下する可能性があることが示されています。特に、閉経後の女性においては、ソイの摂取量が多いほど乳がんリスクが低下するという逆相関が見られました（doc:MED-841、doc:MED-5114）。
+2. 大豆食品の摂取は、エストロゲンレベルに大きな影響を与えないことが示されています。特に、アジアで消費される量の大豆食品は、乳がんリスクに対する悪影響を懸念する必要がないことが示唆されています（doc:MED-753、doc:MED-841）。
+3. 大豆イソフラボンは、男性に対して女性化作用を持たないことが臨床研究で確認されています（doc:MED-4755）。
+
+### 分からないこと
+1. 大豆がホルモンに与える影響が個々の体質や健康状態によって異なる可能性があるため、すべての人にとって安全であるかどうかは明確ではありません。
+2. 大豆の摂取が特定のホルモン関連の健康問題にどのように影響するかについての詳細なメカニズムは、まだ完全には解明されていません。","doc=MED-841 score=0.716 | The association between soy and breast cancer risk did not differ according to estrogen receptor (ER)/progesterone receptor (PR) status, but the estimated intake of soy isoflavones showed an inverse association only amon…
+doc=MED-753 score=0.677 | Estrogen levels in nipple aspirate fluid and serum during a randomized soy trial Background Based on the hypothesized protective effect, we examined the effect of soy foods on estrogens in nipple aspirate fluid (NAF) and…
+doc=MED-5115 score=0.675 | Genistein genotoxicity: critical considerations of in vitro exposure dose. The potential health benefits of soy-derived phytoestrogens include their reported utility as anticarcinogens, cardioprotectants and as hormone r…","['MED-841', 'MED-753', 'MED-5115', 'MED-5114', 'MED-841', 'MED-4755', 'MED-753', 'MED-4786']",47.1586669991666,8.25954200081469,55.41820899998129,5626.244377001058,5681.883961000494
+256,beir_nfcorpus_cs256,18,ターメリックって体に良いの？,Is turmeric good for you?,8,"ターメリック（ウコン）は体に良いとされるいくつかの効果がありますが、具体的な効果については以下のように分けられます。
+
+### 分かること
+1. **抗がん作用**: ターメリックは、がんのリスクを低下させる可能性があるとされています。特に、成分であるクルクミンがその主要な効果を担っていると考えられています（doc:MED-2794）。
+2. **抗炎症作用**: ターメリックは抗炎症作用を持ち、慢性炎症に関連する疾患に対して有効であることが示されています（doc:MED-2817）。
+3. **その他の健康効果**: ターメリックは、糖尿病、アルツハイマー病、腸疾患などの慢性疾患に対しても研究が進められており、いくつかの臨床試験で効果が示されています（doc:MED-2783、doc:MED-2811）。
+
+### 分からないこと
+1. **全ての効果のメカニズム**: ターメリックの全ての生物学的活動がクルクミンによるものなのか、他の成分が関与しているのかは明確ではありません（doc:MED-2825）。
+2. **長期的な影響**: ターメリックの長期的な摂取が健康に与える影響については、さらなる研究が必要です（doc:MED-2788）。
+
+このように、ターメリックには健康に良いとされる多くの効果がありますが、全てのメカニズムや長期的な影響についてはまだ解明されていない部分もあります。","doc=MED-2794 score=0.738 | Dietary turmeric potentially reduces the risk of cancer. Turmeric, a plant rhizome that is often dried, ground and used as a cooking spice, has also been used medicinally for several thousand years. Curcumin, the phytoch…
+doc=MED-2783 score=0.730 | to modulate numerous cell-signaling pathways. In clinical trials, turmeric has shown efficacy against numerous human ailments including lupus nephritis, cancer, diabetes, irritable bowel syndrome, acne, and fibrosis. Thu…
+doc=MED-2825 score=0.694 | Curcumin-free turmeric exhibits anti-inflammatory and anticancer activities: Identification of novel components of turmeric. Turmeric, a dried powder derived from the rhizome of Curcuma longa, has been used for centuries…","['MED-2794', 'MED-2783', 'MED-2825', 'MED-2783', 'MED-2788', 'MED-2817', 'MED-1937', 'MED-2811']",52.03083299966238,5.899374998989515,57.930207998651895,7957.915129001776,8015.964920999977
+256,beir_nfcorpus_cs256,19,糖尿病に一番良い食事って何？,Best diet for diabetes?,8,"### 分かること
+1. **ベジタリアンおよびビーガンダイエットの効果**: ベジタリアンやビーガンダイエットは、2型糖尿病の管理において重要な利点を提供することが示されています。これらの食事は、体重管理、血糖コントロール、心血管リスクの改善に寄与します（doc:MED-4389, doc:MED-4984）。
+2. **地中海食の可能性**: 地中海食も、適切に調整されれば糖尿病の予防に有益な栄養選択肢となる可能性があります（doc:MED-1404）。
+3. **豆類の利点**: 豆類は高い栄養価を持ち、糖尿病の治療や予防において抗糖尿病効果があることが示されています（doc:MED-2146）。
+
+### 分からないこと
+1. **具体的な食事メニュー**: 糖尿病に一番良い食事の具体的なメニューやレシピについては、コンテキストには記載されていません。
+2. **個々のニーズに応じた調整**: 各個人の健康状態や好みに応じた食事の調整方法については、詳細が不明です。","doc=MED-4389 score=0.642 | Usefulness of vegetarian and vegan diets for treating type 2 diabetes. Significant benefits for diabetes prevention and management have been observed with vegetarian and especially vegan diets. This article reviews obser…
+doc=MED-1404 score=0.622 | public health importance, since no consensus exists concerning the best anti-diabetic diet. Mediterranean diet could, if appropriately adjusted to reflect local food availability and individual's needs, constitute a bene…
+doc=MED-2146 score=0.601 | Antidiabetic potential of commonly consumed legumes: a review. Over the last few decades, lifestyle changes have resulted in a drastic increase in the incidence of diabetes all over the world, especially in the developin…","['MED-4389', 'MED-1404', 'MED-2146', 'MED-4984', 'MED-2002', 'MED-1681', 'MED-4985', 'MED-2978']",60.48041699978057,8.465791999697103,68.94620899947768,6460.243919000277,6529.308627999853
+256,beir_nfcorpus_cs256,20,炎症に悪い食べ物は何？,What foods are bad for inflammation?,8,"### 分かること
+炎症に悪い食べ物としては、以下のようなものが挙げられます：
+
+1. **高タンパク質の肉や魚**：特に動物性タンパク質が多い食事は、炎症性腸疾患のリスクを高める可能性があるとされています（doc:MED-3964）。
+2. **飽和脂肪酸を多く含む食品**：飽和脂肪酸は炎症を引き起こす要因と考えられています（doc:MED-5228）。
+3. **加工肉や高脂肪の食品**：これらは炎症を悪化させる可能性があるとされています（doc:MED-4844）。
+
+### 分からないこと
+具体的にどの食品が炎症に悪いか、またその影響の程度については、コンテキストには詳細な情報が含まれていません。例えば、特定の食品名やその摂取量に関する具体的なデータは示されていません。","doc=MED-4349 score=0.645 | Anti-inflammatory effects of plant-based foods and of their constituents. Inflammation is a pathological condition underlying a number of diseases including cardiovascular diseases, cancer, and chronic inflammatory disea…
+doc=MED-4627 score=0.612 | with typical North American and Northern European dietary patterns in most observational and interventional studies and may become the diet of choice for diminishing chronic inflammation in clinical practice.
+doc=MED-4337 score=0.590 | fresh fruit and vegetables. The capacity of food extracts to induce TNF-α secretion in monocytes correlated with the content of both TLR2 (r 0·837) and TLR4 stimulants (r 0·748), and was completely abolished by specific …","['MED-4349', 'MED-4627', 'MED-4337', 'MED-3964', 'MED-4844', 'MED-4627', 'MED-4345', 'MED-5228']",52.393916999790235,6.0374999993655365,58.43141699915577,4451.649293998344,4510.168085000259
+512,beir_nfcorpus_cs512,1,LDLコレステロールとは何で、なぜ重要なの？,What is LDL cholesterol and why does it matter?,8,"### 分かること
+LDLコレステロール（低密度リポタンパク質コレステロール）は、血液中のコレステロールの一種であり、心血管疾患のリスク因子として重要です。最適なLDLコレステロールの範囲は50〜70 mg/dlとされており、この範囲に保つことで動脈硬化の進行や冠動脈疾患のイベントを最小限に抑えることができるとされています（doc:MED-1428）。また、LDLコレステロールの高いレベルは、心臓病のリスクを増加させるため、管理が重要です（doc:MED-2525）。
+
+### 分からないこと
+LDLコレステロールの具体的な機能や、どのようにして体内で生成されるのか、またその管理方法についての詳細なメカニズムは、コンテキストには記載されていません。さらに、LDLコレステロールの具体的な健康への影響や、個々の食事や生活習慣がどのように影響するかについても、詳細は不明です。","doc=MED-1428 score=0.652 | Optimal low-density lipoprotein is 50 to 70 mg/dl: lower is better and physiologically normal. The normal low-density lipoprotein (LDL) cholesterol range is 50 to 70 mg/dl for native hunter-gatherers, healthy human neona…
+doc=MED-4352 score=0.610 | Effects of dietary protein on composition and metabolism of plasma lipoproteins in rabbits. Changes in the concentration and composition of serum VLDL, LDL, and HDL were studied in rabbits transferred from Chow diets to …
+doc=MED-1884 score=0.591 | Maintenance of the LDL cholesterol:HDL cholesterol ratio in an elderly population given a dietary cholesterol challenge. We previously evaluated the responses to dietary cholesterol in children and young adults. In this …","['MED-1428', 'MED-4352', 'MED-1884', 'MED-1882', 'MED-2525', 'MED-1190', 'MED-1890', 'MED-5118']",48.331916999813984,11.028541999621666,59.36045899943565,5568.494544999339,5628.0806270006
+512,beir_nfcorpus_cs512,2,ビタミンB12を多く含む一般的な食品は？,What are common dietary sources of vitamin B12?,8,"### 分かること
+ビタミンB12を多く含む一般的な食品には、以下のような動物性食品があります：
+- 肉（特に牛肉や羊肉）
+- 魚
+- 卵
+- 牛乳
+- 貝類（シェルフィッシュ）
+
+これらの食品は、ビタミンB12の良好な供給源とされています（doc:MED-5131）。また、ビタミンB12が強化された朝食用シリアルも、特にベジタリアンや高齢者にとって貴重な供給源となります（doc:MED-5131）。
+
+### 分からないこと
+具体的な食品名や、各食品に含まれるビタミンB12の量については、コンテキストには記載されていません。また、植物性食品の中でビタミンB12を含むものについても、具体的な種類や量は示されていません（doc:MED-5131）。","doc=MED-5131 score=0.672 | Vitamin B12 sources and bioavailability. The usual dietary sources of vitamin B(12) are animal foods, meat, milk, egg, fish, and shellfish. As the intrinsic factor-mediated intestinal absorption system is estimated to be…
+doc=MED-4511 score=0.640 | Metabolic vitamin B12 status on a mostly raw vegan diet with follow-up using tablets, nutritional yeast, or probiotic supplements. BACKGROUND: Pure vegetarian diets might cause cobalamin deficiency due to lack of dietary…
+doc=MED-5129 score=0.606 | Modern society and prospects of low vitamin B12 intake. BACKGROUND: Vitamin B(12) deficiency can occur in individuals with dietary patterns that exclude animal foods and patients who are unable to absorb vitamin B(12 )in…","['MED-5131', 'MED-4511', 'MED-5129', 'MED-4683', 'MED-4872', 'MED-981', 'MED-922', 'MED-2942']",47.54312499972002,6.128999999418738,53.67212499913876,4063.182751999193,4116.918417999841
+512,beir_nfcorpus_cs512,3,食物繊維は血糖値にどう影響する？,How does fiber affect blood sugar levels?,8,"### 分かること
+食物繊維は血糖値に対してポジティブな影響を与えることが示されています。具体的には、高食物繊維の食事は、インスリン感受性を高め、血糖の処理を改善することが報告されています。例えば、ある研究では、高炭水化物・高食物繊維の食事を摂取した結果、空腹時の血糖値が低下し、グルコースの処理速度が向上したことが示されています（doc:MED-1609）。また、全粒穀物の摂取が高いと、糖尿病のリスクが低下することも確認されています（doc:MED-1876）。
+
+### 分からないこと
+食物繊維が血糖値に与える具体的なメカニズムや、どの種類の食物繊維が特に効果的であるかについては、コンテキストには詳細が記載されていません。また、食物繊維の摂取量がどの程度であれば最も効果的かについても明確な情報はありません。","doc=MED-1609 score=0.557 | High-carbohydrate, high-fiber diets increase peripheral insulin sensitivity in healthy young and old adults. To examine extra-alimentary effects of high-carbohydrate, high-fiber (HCF) diets, insulin-mediated glucose disp…
+doc=MED-2529 score=0.525 | Effect of a very-high-fiber vegetable, fruit, and nut diet on serum lipids and colonic function. We tested the effects of feeding a diet very high in fiber from fruit and vegetables. The levels fed were those, which had …
+doc=MED-1232 score=0.512 | High dietary fiber intake prevents stroke at a population level. BACKGROUND & AIMS: This research was aimed at clarifying whether high dietary fiber intake has an impact on incidence and risk of stroke at a population le…","['MED-1609', 'MED-2529', 'MED-1232', 'MED-1706', 'MED-1709', 'MED-1234', 'MED-3733', 'MED-1876']",52.41312499856576,5.705958001271938,58.1190829998377,5969.579878001241,6027.806295000119
+512,beir_nfcorpus_cs512,4,飽和脂肪酸と不飽和脂肪酸の違いは？,What is the difference between saturated and unsaturated fat?,8,"### 分かること
+飽和脂肪酸と不飽和脂肪酸の違いについて、以下の点が分かります。
+
+1. **飽和脂肪酸（SAFA）**は、主に動物性脂肪に多く含まれ、体内でのインスリン感受性に悪影響を及ぼすことがあるとされています。例えば、飽和脂肪酸を多く含む食事は、インスリン感受性を10%低下させることが示されています（doc:MED-1454）。
+
+2. **不飽和脂肪酸**には、単不飽和脂肪酸（MUFA）や多価不飽和脂肪酸（PUFA）があり、これらは飽和脂肪酸に比べて健康に良い影響を与えることが多いとされています。特に、単不飽和脂肪酸を多く含む食事は、インスリン感受性を改善する可能性があります（doc:MED-1454、doc:MED-5261）。
+
+3. 飽和脂肪酸の摂取は、心血管疾患のリスクに直接的な関連がないという研究結果もありますが（doc:MED-1556）、その影響は個人の健康状態や食事全体のバランスによる可能性があります。
+
+### 分からないこと
+1. 飽和脂肪酸と不飽和脂肪酸の具体的な化学構造の違いや、どの食品にどの脂肪酸が多く含まれているかについては、コンテキストには記載されていません。
+
+2. 飽和脂肪酸と不飽和脂肪酸の摂取が、長期的にどのように健康に影響を与えるかについての詳細なメカニズムや、個々の体質による影響の違いについても明確には分かりません。","doc=MED-1454 score=0.541 | Substituting dietary saturated for monounsaturated fat impairs insulin sensitivity in healthy men and women: The KANWU Study. AIMS/HYPOTHESIS: The amount and quality of fat in the diet could be of importance for developm…
+doc=MED-1552 score=0.511 | Dietary lipids and blood cholesterol: quantitative meta-analysis of metabolic ward studies. OBJECTIVE: To determine the quantitative importance of dietary fatty acids and dietary cholesterol to blood concentrations of to…
+doc=MED-1238 score=0.509 | Relationship of dietary fat to glucose metabolism. The relationship between dietary fat and glucose metabolism has been recognized for at least 60 years. In experimental animals, high fat diets result in impaired glucose…","['MED-1454', 'MED-1552', 'MED-1238', 'MED-1556', 'MED-5261', 'MED-1061', 'MED-5277', 'MED-5267']",41.395041000214405,8.071709000432747,49.46675000064715,10032.249754000077,10081.958045999272
+512,beir_nfcorpus_cs512,5,インターミッテント・ファスティング（断続的断食）とは？,What is intermittent fasting?,8,"インターミッテント・ファスティング（断続的断食）について、以下のように分けてお答えします。
+
+### 分かること
+1. インターミッテント・ファスティングは、食事の摂取を特定の時間帯に制限する食事法であり、カロリー制限を伴うことが多いです（doc:MED-1617）。
+2. 断食は、メタボリックシンドロームや心血管疾患のリスク要因を改善する可能性があることが示されています（doc:MED-2148）。
+3. 断食後に特定の食事（例えば、ベジタリアンダイエット）を続けることが、健康に良い影響を与える可能性があるという研究もあります（doc:MED-4847）。
+
+### 分からないこと
+1. インターミッテント・ファスティングの具体的な方法や実施期間については、コンテキストには記載されていません。
+2. 断続的断食がどのように個々の健康状態に影響を与えるか、具体的なメカニズムについては詳細が不明です。
+3. 他の食事法との比較や、長期的な効果についての情報は提供されていません。","doc=MED-1617 score=0.455 | Effect of a 21 day Daniel Fast on metabolic and cardiovascular disease risk factors in men and women Background Dietary modification via caloric restriction is associated with multiple effects related to improved metabol…
+doc=MED-2148 score=0.371 | Regular consumption of pulses for 8 weeks reduces metabolic syndrome risk factors in overweight and obese adults. Pulses are low in energy density, supporting their inclusion in the diet for the management of risk factor…
+doc=MED-4847 score=0.362 | Fasting followed by vegetarian diet in patients with rheumatoid arthritis: a systematic review. Clinical experience suggests that fasting followed by vegetarian diet may help patients with rheumatoid arthritis (RA). We r…","['MED-1617', 'MED-2148', 'MED-4847', 'MED-1620', 'MED-3583', 'MED-3819', 'MED-2149', 'MED-1862']",58.05458299983002,8.958624999650056,67.01320799948007,7347.961003000819,7415.172753000661
+512,beir_nfcorpus_cs512,6,心臓の健康には緑茶とコーヒーどちらが良い？,Is green tea better than coffee for heart health?,8,"### 分かること
+1. **緑茶の心臓への影響**: 緑茶の消費は、健康な個体において内皮機能に急性の有益な効果をもたらすことが示されています。具体的には、緑茶を摂取した際に、上腕動脈の流れ媒介性拡張（FMD）が有意に増加したという結果があります（doc_id: MED-1645）。
+2. **コーヒーの心臓への影響**: コーヒーの消費は、心血管リスクに対して中立的または有益な影響を持つ可能性があるとされています。特に、コーヒーの習慣的な摂取は、心血管疾患や全死因死亡率のリスクを低下させる可能性があるというデータがあります（doc_id: MED-5244）。
+
+### 分からないこと
+1. **緑茶とコーヒーの直接比較**: 緑茶とコーヒーの心臓の健康に対する効果を直接比較した研究は見当たらないため、どちらがより良いかを断定することはできません。
+2. **個々の健康状態への影響**: 緑茶やコーヒーが特定の個人の健康状態にどのように影響するかは、個々の健康状態や生活習慣によって異なるため、一般的な結論を出すことは難しいです。","doc=MED-1645 score=0.702 | The acute effect of green tea consumption on endothelial function in healthy individuals. BACKGROUND: Tea consumption is associated with decreased cardiovascular risk. Flow-mediated dilatation (FMD) of the brachial arter…
+doc=MED-5052 score=0.658 | Can green tea do that? A literature review of the clinical evidence. OBJECTIVE: Habitual green tea consumption has long been associated with health benefits including chemoprevention and cardiovascular protection. This n…
+doc=MED-1637 score=0.598 | Black tea increases coronary flow velocity reserve in healthy male subjects. Epidemiologic studies suggest that tea consumption decreases the risk for cardiovascular events. However, there has been no clinical report exa…","['MED-1645', 'MED-5052', 'MED-1637', 'MED-4776', 'MED-5257', 'MED-1621', 'MED-5249', 'MED-5244']",56.98137499894074,9.974042000976624,66.95541699991736,7373.918086999765,7440.953044999333
+512,beir_nfcorpus_cs512,7,減量には低糖質と低脂質のどちらが効果的？,Which is more effective for weight loss: low-carb or low-fat diets?,8,"### 分かること
+1. 低糖質ダイエット（LCD）は、体重減少において有意な効果を示すことがある。例えば、あるメタアナリシスでは、低糖質ダイエットが体重を平均7.04 kg減少させることが報告されている（doc_id: MED-2586）。
+2. 低糖質ダイエットは、心血管リスク因子に対しても有利な影響を与えることが示されており、特にLDLコレステロールやトリグリセリドの減少が見られる（doc_id: MED-4515）。
+3. 低脂質ダイエットも体重減少に寄与するが、低糖質ダイエットと比較してその効果は同等であることが示されている（doc_id: MED-4985）。
+
+### 分からないこと
+1. どちらのダイエットが長期的に見てより効果的かは、明確には示されていない。特に、長期的な健康への影響については不明な点が多い（doc_id: MED-2586）。
+2. 低糖質ダイエットが全体的な死亡率に与える影響については、動物性食品に基づく低糖質ダイエットが高い死亡率と関連している一方で、植物性の低糖質ダイエットは低い死亡率と関連していることが示されているが、詳細なメカニズムは不明である（doc_id: MED-4514）。","doc=MED-4515 score=0.630 | The effect of a plant-based low-carbohydrate (""Eco-Atkins"") diet on body weight and blood lipid concentrations in hyperlipidemic subjects. BACKGROUND: Low-carbohydrate, high-animal protein diets, which are advocated for …
+doc=MED-2586 score=0.613 | Systematic review and meta-analysis of clinical trials of the effects of low carbohydrate diets on cardiovascular risk factors. A systematic review and meta-analysis were carried out to study the effects of low-carbohydr…
+doc=MED-1616 score=0.603 | Very-low-carbohydrate ketogenic diet v. low-fat diet for long-term weight loss: a meta-analysis of randomised controlled trials. The role of very-low-carbohydrate ketogenic diets (VLCKD) in the long-term management of ob…","['MED-4515', 'MED-2586', 'MED-1616', 'MED-4880', 'MED-4514', 'MED-2588', 'MED-2591', 'MED-4985']",52.6498340004764,8.152207999955863,60.802042000432266,6421.72366900013,6482.6248369990935
+512,beir_nfcorpus_cs512,8,筋肉づくりにおいて植物性たんぱく質と動物性たんぱく質はどう違う？,How does plant protein compare with animal protein for muscle building?,8,"筋肉づくりにおいて、植物性たんぱく質と動物性たんぱく質にはいくつかの違いがあります。
+
+### 分かること
+1. **たんぱく質の摂取量**: ベルギーの調査によると、動物性たんぱく質の摂取量は1日あたり47gで、植物性たんぱく質は25gであったことが示されています（doc:MED-4258）。これは、動物性たんぱく質が筋肉づくりにおいて一般的に多く摂取されていることを示唆しています。
+
+2. **健康への影響**: 植物性たんぱく質は、体重やBMIに対して逆相関があることが示されています。特に、男性では植物性たんぱく質の摂取がBMIを低下させる傾向があることが報告されています（doc:MED-4258）。また、植物性たんぱく質は血圧を下げる効果がある可能性があることも示されています（doc:MED-1869）。
+
+3. **脂質への影響**: 植物性たんぱく質を含む食事は、動物性たんぱく質を含む食事に比べて、血中のコレステロールやトリグリセリドのレベルに異なる影響を与えることがあるとされています（doc:MED-1250、doc:MED-1249）。特に、植物性たんぱく質を摂取した場合、血中コレステロールが低下する傾向が見られました。
+
+### 分からないこと
+1. **筋肉の成長に対する具体的な効果**: 植物性たんぱく質と動物性たんぱく質が筋肉の成長にどのように具体的に影響するかについての詳細な比較は、コンテキストには含まれていません。
+
+2. **最適な摂取比率**: 筋肉づくりにおいて、植物性たんぱく質と動物性たんぱく質の最適な摂取比率や組み合わせについての具体的なガイドラインは示されていません。
+
+このように、植物性たんぱく質と動物性たんぱく質には異なる特性があり、それぞれの健康への影響や摂取量に関する情報は得られていますが、筋肉の成長に対する具体的な効果については不明な点が多いです。","doc=MED-4258 score=0.523 | Plant and animal protein intake and its association with overweight and obesity among the Belgian population. The objective of the present study was to assess animal and plant protein intakes in the Belgian population an…
+doc=MED-1250 score=0.494 | A comparison of the effect of diets containing beef protein and plant proteins on blood lipids of healthy young men. The effect of plant and animal protein on blood lipid levels was investigated in eight healthy normolip…
+doc=MED-1257 score=0.476 | Protein and coronary heart disease: the role of different protein sources. Meat protein is associated with an increase in risk of heart disease. Recent data have shown that meat protein appeared to be associated with wei…","['MED-4258', 'MED-1250', 'MED-1257', 'MED-1249', 'MED-1750', 'MED-5113', 'MED-1869', 'MED-2204']",55.579915999260265,8.255292001194903,63.83520800045517,11904.188213000452,11968.14133800035
+512,beir_nfcorpus_cs512,9,オリーブオイルはバターより健康に良い？その理由は？,Is olive oil healthier than butter? Why?,8,"### 分かること
+オリーブオイルは、特にエクストラバージンオリーブオイルが心血管疾患のリスクを低下させることに関連しているという研究結果があります。例えば、PREDIMED研究では、オリーブオイルの摂取が心血管疾患や死亡リスクを減少させることが示されています。具体的には、エクストラバージンオリーブオイルの摂取量が10g増加するごとに、心血管疾患のリスクが10%、死亡リスクが7%減少することが報告されています（doc_id: MED-1390）。また、オリーブオイルに含まれるポリフェノールが抗炎症作用を持ち、心血管の健康に寄与することも示されています（doc_id: MED-5274）。
+
+### 分からないこと
+バターとオリーブオイルの健康効果を直接比較する具体的なデータは提供されていません。したがって、オリーブオイルがバターよりも健康に良いかどうかを断定することはできません。また、バターの成分や健康への影響についての情報もコンテキストには含まれていないため、比較するための十分な情報がありません。","doc=MED-1373 score=0.604 | The role of virgin olive oil components in the modulation of endothelial function. The endothelium is involved in many of the processes related to the development of atherosclerosis, which is considered an inflammatory d…
+doc=MED-1390 score=0.601 | Olive oil intake and risk of cardiovascular disease and mortality in the PREDIMED Study Background It is unknown whether individuals at high cardiovascular risk sustain a benefit in cardiovascular disease from increased …
+doc=MED-4006 score=0.533 | Diets high in palmitic acid (16:0), lauric and myristic acids (12:0 + 14:0), or oleic acid (18:1) do not alter postprandial or fasting plasma homoc... BACKGROUND: Dietary fat type is known to modulate the plasma lipid pr…","['MED-1373', 'MED-1390', 'MED-4006', 'MED-5273', 'MED-5260', 'MED-5269', 'MED-5263', 'MED-5274']",48.256124999170424,13.742417000685236,61.99854199985566,5083.699668999543,5145.823168999414
+512,beir_nfcorpus_cs512,10,全粒穀物と精製穀物の違いは？,What’s the difference between whole grains and refined grains?,8,"### 分かること
+全粒穀物と精製穀物の主な違いは、全粒穀物が穀物のすべての部分（外皮、胚芽、胚乳）を含んでいるのに対し、精製穀物は外皮や胚芽が取り除かれ、主に胚乳部分のみが残っている点です。全粒穀物は栄養素や食物繊維が豊富で、健康に対するさまざまな保護効果があるとされています。例えば、全粒穀物の摂取は、がん、心血管疾患、糖尿病、肥満に対して保護的であることが示されています（doc:MED-2022）。一方、精製穀物はこれらの健康効果が少ないとされています（doc:MED-1322）。
+
+### 分からないこと
+全粒穀物と精製穀物の具体的な栄養成分の違いや、どのようにそれぞれが体に影響を与えるかについての詳細なメカニズムは、コンテキストには記載されていません。また、全粒穀物の摂取がどの程度の量で効果を発揮するかについても具体的な数値は示されていません。","doc=MED-1322 score=0.504 | Whole grain and refined grain consumption and the risk of type 2 diabetes: a systematic review and dose-response meta-analysis of cohort studies. Several studies have suggested a protective effect of intake of whole grai…
+doc=MED-2022 score=0.497 | Whole grains and human health. Epidemiological studies find that whole-grain intake is protective against cancer, CVD, diabetes, and obesity. Despite recommendations to consume three servings of whole grains daily, usual…
+doc=MED-1305 score=0.496 | Whole grain intake in relation to body weight: from epidemiological evidence to clinical trials. This viewpoint aims to 1) review the available scientific literature on the relationship between whole grain consumption an…","['MED-1322', 'MED-2022', 'MED-1305', 'MED-1308', 'MED-5154', 'MED-1302', 'MED-4912', 'MED-2020']",50.014333999570226,7.780249999996158,57.794583999566385,6802.844711999569,6860.741836999296
+512,beir_nfcorpus_cs512,11,炎症は慢性疾患とどう関係する？,How does inflammation relate to chronic disease?,8,"### 分かること
+炎症は慢性疾患と密接に関連していることが分かります。特に、低度の全身性炎症（「メタフラミン」）は、肥満や心血管疾患、2型糖尿病、癌などの多くの慢性疾患と関連しているとされています（doc:MED-4202）。また、炎症は有害な刺激に対する保護反応であり、進化の過程で特定の環境条件に最適化されてきたものの、現代の環境の急速な変化がこの最適化を妨げ、慢性疾患のリスクを高めていることも示されています（doc:MED-3705）。
+
+### 分からないこと
+炎症と慢性疾患の関係の詳細なメカニズムや、特定の生活習慣がどのように炎症を引き起こすかについては、まだ完全には解明されていない部分があります。また、炎症が慢性疾患に与える影響の程度や、個々の疾患における具体的な役割についても、さらなる研究が必要です（doc:MED-3705、doc:MED-5033）。","doc=MED-4202 score=0.614 | Non-nutrient causes of low-grade, systemic inflammation: support for a 'canary in the mineshaft' view of obesity in chronic disease. A form of low-grade, systemic inflammation ('metaflammation') is linked to many types o…
+doc=MED-3705 score=0.525 | Evolution of Inflammatory Diseases The association of inflammation with modern human diseases (e.g. obesity, cardiovascular disease, type 2 diabetes mellitus, cancer) remains an unsolved mystery of current biology and me…
+doc=MED-5033 score=0.489 | Cancer is a Preventable Disease that Requires Major Lifestyle Changes This year, more than 1 million Americans and more than 10 million people worldwide are expected to be diagnosed with cancer, a disease commonly believ…","['MED-4202', 'MED-3705', 'MED-5033', 'MED-4627', 'MED-4269', 'MED-3709', 'MED-4346', 'MED-2809']",59.0459169998212,7.418708000841434,66.46462500066264,5915.210544000729,5981.931545000407
+512,beir_nfcorpus_cs512,12,腸内細菌叢（マイクロバイオーム）は免疫にどう影響する？,How does the gut microbiome influence immunity?,8,"### 分かること
+腸内細菌叢（マイクロバイオーム）は免疫に対して重要な影響を与えることが分かっています。具体的には、腸内の免疫系は病原体に反応しつつ、食物抗原や常在微生物に対しては比較的無反応である必要があります。このバランスが崩れると、慢性的な炎症やアレルギーの原因となることがあります（doc:MED-3709）。また、腸内細菌は宿主の免疫応答に影響を与え、全身的な免疫反応にも関与していることが示されています（doc:MED-3108）。さらに、腸内の免疫細胞は、常在微生物との共存を維持しつつ、有害な病原体を排除するための適切な免疫応答を生成することが求められています（doc:MED-3103）。
+
+### 分からないこと
+腸内細菌叢が免疫に与える影響の具体的なメカニズムや、どのようにして腸内細菌の組成が免疫系の機能に影響を与えるのかについては、詳細な情報が不足しています。また、腸内細菌叢の変化がどのようにして特定の病気や健康状態に結びつくのかについても、さらなる研究が必要です。","doc=MED-3108 score=0.699 | Epithelial barrier biology: good fences make good neighbours The external surfaces of the body, such as the skin and the gastrointestinal mucosal membrane, are an important line of defence preventing the invasion of micr…
+doc=MED-3672 score=0.694 | 99th Dahlem Conference on Infection, Inflammation and Chronic Inflammatory Disorders: Psycho-neuroimmunology and the intestinal microbiota: clinical observations and basic mechanisms This is a rapidly emerging field. The…
+doc=MED-3709 score=0.667 | Immunity, inflammation, and allergy in the gut. The gut immune system has the challenge of responding to pathogens while remaining relatively unresponsive to food antigens and the commensal microflora. In the developed w…","['MED-3108', 'MED-3672', 'MED-3709', 'MED-1413', 'MED-3105', 'MED-3103', 'MED-4640', 'MED-4760']",59.591582999928505,8.107583000310115,67.69916600023862,6561.393962001603,6629.189003000647
+512,beir_nfcorpus_cs512,13,抗酸化物質が健康に影響する仕組み（仮説）は何？,What are the proposed mechanisms behind antioxidants and health?,8,"### 分かること
+抗酸化物質が健康に影響する仕組みについては、いくつかの仮説が存在します。まず、抗酸化物質は、酸素が生物に与えるダメージ（酸化ストレス）に対抗するために進化してきたと考えられています。植物は光合成中に生成される反応性酸素種（ROS）から自らを守るために抗酸化物質を使用し、人間の体も同様にこれらの酸化物質にさらされています（doc:MED-4203）。さらに、抗酸化物質は細胞内のシグナル伝達や調節機能にも関与しており、特に植物由来の抗酸化物質は、健康維持に重要な役割を果たすとされています（doc:MED-4687）。また、抗酸化物質が体内の抗酸化遺伝子の発現を促進することも示唆されています（doc:MED-3452）。
+
+### 分からないこと
+抗酸化物質が健康に与える影響の具体的なメカニズムや、どの程度の摂取が最も効果的であるかについては、まだ明確な結論が出ていない部分があります。特に、抗酸化ビタミンのサプリメントが健康に与える影響については、最近の研究では必ずしも有益でない可能性が示唆されており、さらなる研究が必要です（doc:MED-3452、doc:MED-2703）。また、抗酸化物質がどのようにして特定の病気のリスクを低下させるのか、具体的なメカニズムについてはまだ解明されていない点が多いです。","doc=MED-4203 score=0.633 | Evolution of dietary antioxidants. Oxygen is vital for most organisms but, paradoxically, damages key biological sites. Oxygenic threat is met by antioxidants that evolved in parallel with our oxygenic atmosphere. Plants…
+doc=MED-3452 score=0.615 | Fostering antioxidant defences: up-regulation of antioxidant genes or antioxidant supplementation? Vitamins have traditionally been considered as food components that are required in the normal diet to prevent deficienci…
+doc=MED-4687 score=0.582 | Vegetarian diets and public health: biomarker and redox connections. Vegetarian diets are rich in antioxidant phytochemicals. However, they may not act as antioxidants in vivo, and yet still have important signaling and …","['MED-4203', 'MED-3452', 'MED-4687', 'MED-4206', 'MED-2703', 'MED-2664', 'MED-3451', 'MED-2696']",28.557709001688636,9.129832998951315,37.68754200063995,7572.799212000973,7610.55916999976
+512,beir_nfcorpus_cs512,14,ビタミンDの高用量サプリ摂取にはリスクがある？,Are there risks to taking high-dose vitamin D supplements?,8,"### 分かること
+ビタミンDの高用量サプリメント摂取には、リスクがあるかどうかについての情報があります。一般的に、ビタミンDの高用量（例えば、1,000 IU以上）を摂取することは、低いリスクであるとされています。特に、1日あたりの摂取量が10,000 IU以下であれば、血中の25-ヒドロキシビタミンD濃度が200 ng/mlを超えることはないとされています（doc_id: MED-4570）。また、ビタミンDの摂取による毒性のリスクは低いとされています（doc_id: MED-4573）。
+
+ただし、ビタミンD3とカルシウムを併用した場合、腎結石のリスクが増加することが示されています（doc_id: MED-3990）。また、アルファカルシドールやカルシトリオールは高カルシウム血症のリスクを増加させることがあるため、注意が必要です（doc_id: MED-3990）。
+
+### 分からないこと
+ビタミンDの高用量摂取に関する具体的なリスクや副作用については、個人差が大きく、どの程度の用量が安全かは一概には言えません。また、ビタミンDの摂取が全ての人に対して同じ効果をもたらすわけではなく、年齢、性別、健康状態によっても異なる可能性があります。したがって、個々の状況に応じた専門的なアドバイスが必要です。","doc=MED-4570 score=0.694 | Vitamin D supplement doses and serum 25-hydroxyvitamin D in the range associated with cancer prevention. BACKGROUND: Studies indicate that intake of vitamin D in the range from 1,100 to 4,000 IU/d and a serum 25-hydroxyv…
+doc=MED-4573 score=0.694 | Low Vitamin D Status: Definition, Prevalence, Consequences and Correction Vitamin D is obtained from cutaneous production when 7-dehydrocholesterol is converted to vitamin D3 (cholecalciferol) by ultraviolet B radiation …
+doc=MED-3987 score=0.683 | Comparison of vitamin D2 and vitamin D3 supplementation in raising serum 25-hydroxyvitamin D status: a systematic review and meta-analysis Background: Currently, there is a lack of clarity in the literature as to whether…","['MED-4570', 'MED-4573', 'MED-3987', 'MED-3990', 'MED-714', 'MED-4566', 'MED-4575', 'MED-3988']",49.38387499896635,6.687541001156205,56.071416000122554,8381.951336999919,8438.081170999794
+512,beir_nfcorpus_cs512,15,カフェインの摂りすぎは有害？症状は？,"Can too much caffeine be harmful, and what are the symptoms?",8,"### 分かること
+カフェインの摂りすぎは、いくつかの有害な症状を引き起こす可能性があります。具体的には、以下のような症状が報告されています：
+- 不安（anxiety）
+- 不眠（insomnia）
+- 震え（tremulousness）
+- 動悸（palpitations）
+- 骨密度の低下や骨折のリスク増加（bone loss and possibly increased risk of fractures）【doc:MED-5244】【doc:MED-2155】。
+
+また、カフェインの摂取は心血管系に対して中立的または有益な影響を持つことが示されていますが、過剰摂取はこれらのリスクを高める可能性があります【doc:MED-5244】【doc:MED-2155】。
+
+### 分からないこと
+カフェインの摂取量が具体的にどの程度であれば有害とされるのか、または個々の健康状態によってどのように影響が異なるのかについては、明確な情報は提供されていません。さらに、カフェインの摂取がどのようにして特定の健康問題に寄与するかについての詳細なメカニズムも不明です。","doc=MED-5252 score=0.631 | Caffeine does not increase the risk of atrial fibrillation: a systematic review and meta-analysis of observational studies. BACKGROUND: Atrial fibrillation (AF) is the most prevalent sustained arrhythmia, and risk factor…
+doc=MED-5249 score=0.625 | Coffee and its consumption: benefits and risks. Coffee is the leading worldwide beverage after water and its trade exceeds US $10 billion worldwide. Controversies regarding its benefits and risks still exist as reliable …
+doc=MED-1622 score=0.624 | Coffee, caffeine, and risk of completed suicide: results from 3 prospective cohorts of American adults Objective To evaluate the association between coffee and caffeine consumption and suicide risk in three large-scale c…","['MED-5252', 'MED-5249', 'MED-1622', 'MED-4438', 'MED-5255', 'MED-1631', 'MED-5244', 'MED-2155']",32.966083999781404,6.353875000058906,39.31995899984031,5281.659209998907,5321.036835000996
+512,beir_nfcorpus_cs512,16,人工甘味料は安全？エビデンス的には？,"Are artificial sweeteners safe, according to the evidence?",8,"### 分かること
+人工甘味料の安全性については、科学者の間で意見が分かれています。いくつかの研究では、人工甘味料が体重増加や特定の癌（脳腫瘍や膀胱癌など）を引き起こす可能性があることが示されています（doc:MED-1625）。また、長期間の使用が尿路腫瘍のリスクを高めることが示唆されている研究もあります（doc:MED-5053）。一方で、他の研究では、人工甘味料が糖尿病患者にとって有益である可能性があるとも言われています（doc:MED-5054）。
+
+### 分からないこと
+人工甘味料の安全性に関する結論は一貫しておらず、すべての条件下で「安全」とされるか「危険」とされるかは、研究によって異なります。具体的にどの人工甘味料が安全で、どれが危険であるかについての明確な合意は存在しません。また、長期的な健康影響についてのデータも不足しているため、完全に安全であるとは言い切れません。","doc=MED-5054 score=0.731 | The potential toxicity of artificial sweeteners. Since their discovery, the safety of artificial sweeteners has been controversial. Artificial sweeteners provide the sweetness of sugar without the calories. As public hea…
+doc=MED-1625 score=0.680 | Sugar substitutes: Health controversy over perceived benefits Sugar is an inseparable part of the food we consume. But too much sugar is not ideal for our teeth and waistline. There have been some controversial suggestio…
+doc=MED-4868 score=0.537 | Stevia (Stevia rebaudiana) a bio-sweetener: a review. Studies revealed that Stevia has been used throughout the world since ancient times for various purposes; for example, as a sweetener and a medicine. We conducted a s…","['MED-5054', 'MED-1625', 'MED-4868', 'MED-5056', 'MED-5053', 'MED-1707', 'MED-1624', 'MED-5055']",51.017208001212566,9.196333998261252,60.21354199947382,5389.80871000058,5450.131458999749
+512,beir_nfcorpus_cs512,17,ホルモンへの影響が気になる人にとって大豆は安全？,Is soy safe for people concerned about hormones?,8,"### 分かること
+1. 大豆食品は、アジア人が消費する量では、エストロゲンレベルに有意な影響を与えないことが示されています。具体的には、高大豆食事中のエストロゲンレベルは低大豆食事中よりも低い傾向がありましたが、統計的には有意ではありませんでした（doc:MED-753）。
+2. 大豆の摂取は、特にアジアの高大豆消費者において、乳がんリスクを低下させる可能性があるという研究結果があります。高い大豆摂取量は、乳がんリスクの低下と関連していることが示されています（doc:MED-5114、doc:MED-841）。
+3. 大豆イソフラボンは、男性において女性化作用を持たないことが示されており、テストステロンやエストロゲンレベルに影響を与えないという臨床的な証拠があります（doc:MED-4755）。
+
+### 分からないこと
+1. 大豆がホルモンに与える影響が個々の体質や健康状態によって異なる可能性があるため、すべての人にとって安全かどうかは断定できません。
+2. 大豆の摂取が特定のホルモン関連の健康問題に対してどのように作用するか、または長期的な影響についての詳細なデータは不足しています。","doc=MED-753 score=0.677 | Estrogen levels in nipple aspirate fluid and serum during a randomized soy trial Background Based on the hypothesized protective effect, we examined the effect of soy foods on estrogens in nipple aspirate fluid (NAF) and…
+doc=MED-5115 score=0.675 | Genistein genotoxicity: critical considerations of in vitro exposure dose. The potential health benefits of soy-derived phytoestrogens include their reported utility as anticarcinogens, cardioprotectants and as hormone r…
+doc=MED-5114 score=0.668 | Epidemiology of soy exposures and breast cancer risk Most of the early studies published on soy and breast cancer were not designed to test the effect of soy; the assessment of soy intake was usually crude and few potent…","['MED-753', 'MED-5115', 'MED-5114', 'MED-841', 'MED-4755', 'MED-3127', 'MED-4917', 'MED-3446']",53.80766700000095,6.505082999865408,60.312749999866355,6024.387335999563,6084.789294000075
+512,beir_nfcorpus_cs512,18,ターメリックって体に良いの？,Is turmeric good for you?,8,"### 分かること
+ターメリック（ウコン）は、体に良い影響を与える可能性があることが示されています。具体的には、ターメリックに含まれる成分であるクルクミンは、抗炎症作用や抗がん作用を持つことが研究で示されています（doc:MED-2825、doc:MED-2783）。また、ターメリックは、がんや糖尿病、アルツハイマー病などの慢性疾患に対する効果が研究されており、食事に取り入れることで病気の予防に寄与する可能性があるとされています（doc:MED-2794）。
+
+### 分からないこと
+ターメリックのすべての健康効果がクルクミンによるものなのか、または他の成分が独自に、あるいは相乗的に作用しているのかは明確ではありません（doc:MED-2825）。さらに、ターメリックの消費が具体的にどの程度の健康効果をもたらすのか、またその効果がどのように個人の健康状態に影響を与えるのかについては、さらなる研究が必要です（doc:MED-2794、doc:MED-2811）。","doc=MED-2794 score=0.738 | Dietary turmeric potentially reduces the risk of cancer. Turmeric, a plant rhizome that is often dried, ground and used as a cooking spice, has also been used medicinally for several thousand years. Curcumin, the phytoch…
+doc=MED-2825 score=0.694 | Curcumin-free turmeric exhibits anti-inflammatory and anticancer activities: Identification of novel components of turmeric. Turmeric, a dried powder derived from the rhizome of Curcuma longa, has been used for centuries…
+doc=MED-2783 score=0.652 | Multitargeting by turmeric, the golden spice: From kitchen to clinic. Although much has been published about curcumin, which is obtained from turmeric, comparatively little is known about turmeric itself. Turmeric, a gol…","['MED-2794', 'MED-2825', 'MED-2783', 'MED-2788', 'MED-2817', 'MED-2811', 'MED-2824', 'MED-2243']",52.55033300090872,5.531875000087894,58.082208000996616,5741.221627000414,5799.380252999981
+512,beir_nfcorpus_cs512,19,糖尿病に一番良い食事って何？,Best diet for diabetes?,8,"### 分かること
+糖尿病に対して効果的な食事として、以下の点が挙げられます。
+
+1. **ベジタリアンおよびビーガンダイエット**: これらの食事は、2型糖尿病の管理において重要な利点を提供します。観察研究によると、ベジタリアン食を実践している人々は、非ベジタリアンに比べて糖尿病を発症する可能性が約半分であることが示されています（doc:MED-4984）。
+
+2. **低脂肪植物ベースの食事**: 低脂肪のビーガンダイエットは、従来の糖尿病食よりも血糖コントロールを改善することが多くの研究で示されています。これは主に体重減少に起因していますが、飽和脂肪の摂取を減らし、食物繊維や植物性タンパク質の摂取を増やすことも影響しています（doc:MED-4984、doc:MED-4389）。
+
+3. **豆類の摂取**: 豆類は高い栄養価を持ち、糖尿病の治療や予防において抗糖尿病効果があることが示されています。これらは血糖値や脂質を低下させる作用があり、心血管疾患や腎疾患のリスク要因を減少させるのにも役立ちます（doc:MED-2146）。
+
+### 分からないこと
+- 糖尿病に最も適した具体的な食事プランやレシピについては、コンテキストには記載されていません。
+- 個々の患者の健康状態や好みに応じた食事の調整方法についての詳細は不明です。","doc=MED-4389 score=0.642 | Usefulness of vegetarian and vegan diets for treating type 2 diabetes. Significant benefits for diabetes prevention and management have been observed with vegetarian and especially vegan diets. This article reviews obser…
+doc=MED-2146 score=0.601 | Antidiabetic potential of commonly consumed legumes: a review. Over the last few decades, lifestyle changes have resulted in a drastic increase in the incidence of diabetes all over the world, especially in the developin…
+doc=MED-4984 score=0.598 | Vegetarian and vegan diets in type 2 diabetes management. Vegetarian and vegan diets offer significant benefits for diabetes management. In observational studies, individuals following vegetarian diets are about half as …","['MED-4389', 'MED-2146', 'MED-4984', 'MED-2002', 'MED-1681', 'MED-4985', 'MED-2978', 'MED-2003']",56.12029199983226,8.197749999453663,64.31804199928592,7709.109045999867,7773.4907119993295
+512,beir_nfcorpus_cs512,20,炎症に悪い食べ物は何？,What foods are bad for inflammation?,8,"### 分かること
+炎症に悪い食べ物として、以下のようなものが挙げられます：
+
+1. **高脂肪・高タンパク質の食事**: 特に肉や魚からのタンパク質が多い食事は、炎症性腸疾患のリスクを高める可能性があるとされています（doc:MED-3964）。
+2. **飽和脂肪酸**: 飽和脂肪酸を多く含む食事は、炎症を引き起こす要因とされています（doc:MED-5228）。
+3. **西洋型の食事**: 高脂肪・高タンパク質で、果物や野菜が少ない食事は、炎症性腸疾患の発症リスクを高める可能性があります（doc:MED-1576）。
+
+### 分からないこと
+具体的にどの食材が炎症に悪いか、またはどの程度の摂取がリスクを高めるのかについては、詳細な情報が提供されていないため、断定することはできません。また、個々の食材の影響や、他の要因（遺伝的要因や生活習慣など）との関連についても明確には示されていません。","doc=MED-4349 score=0.645 | Anti-inflammatory effects of plant-based foods and of their constituents. Inflammation is a pathological condition underlying a number of diseases including cardiovascular diseases, cancer, and chronic inflammatory disea…
+doc=MED-3964 score=0.576 | Diet and risk of inflammatory bowel disease. BACKGROUND: A better understanding of the environmental factors leading to inflammatory bowel disease should help to prevent occurrence of the disease and its relapses. AIM: T…
+doc=MED-4627 score=0.572 | Diet and inflammation. The emerging role of chronic inflammation in the major degenerative diseases of modern society has stimulated research into the influence of nutrition and dietary patterns on inflammatory indices. …","['MED-4349', 'MED-3964', 'MED-4627', 'MED-4345', 'MED-5228', 'MED-1576', 'MED-2269', 'MED-4850']",68.8211249998858,5.47254199955205,74.29366699943785,4394.200626999009,4468.686293001156
