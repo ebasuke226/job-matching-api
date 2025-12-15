@@ -16,16 +16,22 @@ class PhoenixEvaluator:
         # データセット読み込み
         dataset = pd.read_csv(dataset_path)
 
-        # 評価実行（簡易）
         results = []
+        total_hit_rate = 0.0
+        total_relevance = 0.0
+
         for i, row in dataset.iterrows():
             query = row['query']
             expected = row['expected']
             actual = model_output[i] if i < len(model_output) else ""
 
-            # 簡易評価
-            hit_rate = 1.0 if expected in actual else 0.0
-            relevance = 0.8  # 仮
+            # retrieval_hit_rate@k (k=1 for simplicity)
+            hit_rate = 1.0 if expected.lower() in actual.lower() else 0.0
+            total_hit_rate += hit_rate
+
+            # relevance (簡易: キーワードマッチ)
+            relevance = len(set(expected.split()) & set(actual.split())) / len(set(expected.split())) if expected.split() else 0.0
+            total_relevance += relevance
 
             results.append({
                 'query': query,
@@ -33,7 +39,16 @@ class PhoenixEvaluator:
                 'relevance': relevance
             })
 
-        return pd.DataFrame(results)
+        avg_hit_rate = total_hit_rate / len(dataset)
+        avg_relevance = total_relevance / len(dataset)
+
+        return {
+            'results': pd.DataFrame(results),
+            'metrics': {
+                'retrieval_hit_rate@1': avg_hit_rate,
+                'average_relevance': avg_relevance
+            }
+        }
 
     def log_to_phoenix(self, trace_data: dict):
         """
